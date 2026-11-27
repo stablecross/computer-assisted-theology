@@ -1,0 +1,399 @@
+# Dispensationalism Debate
+
+Version 2
+
+## Introduction
+
+In the March/April timeframe of 2026 @LaymanSeminary and I started discussing having a debate on Dispensationalism. He would take the “pro” side and I would take the “con” side. As of November, this debate has yet to take place. Nevertheless, this document outlines my strategy and tactics for the debate.
+
+## Strategy
+
+### Definition of Dispensationalism
+
+I was a young Christian in Dispensational circles in the late 70’s and early 80’s. This was the Dispensationalism of Walvoord and Ryrie, with a strict separation between Israel and the Church; an eschatology with a rapture of the church, then a seven year period of tribulation on the world, the rise of the Anti-Christ, the Parousia, and a literal 1,000 year reign of Christ on the earth where all of the Old Testament promises to Israel would be literally fulfilled, including a re-built Temple as envisioned by Ezekiel and the resumption of animal sacrifices - even if only as a memorial rite.  After the 1,000 year period ended, Satan would be finally vanquished and the eternal state with the new heavens and the new earth would commence.
+
+That would put me in the “revised/modified” school of Dispensationalism from the 1950’s to 1980’s. Before that would be the “classical” school from the 1830’s to the 1940’s. After the ‘80’s there is now the “Progressive” school.
+
+Having left Dispensationalism some 25 or 30 years ago, I asked Astra (a ChatGPT model), to list all of the doctrinal distinctives of Dispensationalism held by all three schools. Under pressure, Astra concluded:
+
+> Therefore, the position I can defend remains: **the three schools share beliefs, but I have not established a sufficiently precise doctrinal definition that is both shared across them and distinctive of dispensationalism.**
+
+Therefore, it is incumbent on my opponent to precisely define what doctrinal distinctives he wishes to establish.
+
+### Common Hermeneutic
+
+However, both Astra and Claude observed that, while there might not be a common core of doctrinal distinctives, the schools do have one thing in common. As Astra puts it, all three schools have **a shared hermeneutical commitment rather than a shared doctrinal distinctive:**
+
+> Promises addressed to Israel must retain fulfillment for their original corporate recipient; fulfillment through Christ and Gentile participation cannot eliminate that fulfillment.
+
+Stated differently, Scripture must be read as an original reader would have understood it. At least that was the rule I grew up with. AI tells me that the current rule, from Michael Vlach, one of the leading dispensational theologians today, is that Scripture must be read such that the New Testament does not reinterpret or transcend Old Testament passages in a way that overrides or cancels the original authorial intent of the Old Testament writers. So the new rule substitutes the intent of the original writer for the understanding of the original readers. Whether it is what the original readers would have understood or what the original writer actually meant, the effect is the same. The land promised to Abraham's zera‘ in Genesis 15:18 is a piece of real estate in the Middle East, to be held by the physical descendants of Abraham through Isaac and Jacob. This leads immediately to the distinction between Israel and the Church, which is a position shared by all three schools, even though they differ on the details of how this comes about. The nation of Israel will be restored to the land and will receive blessings under Christ's future rule. The Dispensational schools do not agree on where the Church is during this time.
+
+The problem with this hermeneutic is four fold:
+1. Scripture does not present this as the principle by which Scripture should be read. The only hermeneutic that Scripture does give is that it must be interpreted by the Spirit.
+2. It makes man the arbiter of meaning. But if Scripture must be supernaturally understood, human effort and human systems never produce supernatural results. Man is not, in fact, the arbiter of what Scripture means.
+3. It leads to an understanding of Scripture which can be locally coherent but globally incoherent. That is, what Scripture states later cannot be used to correct an earlier misunderstanding. How this plays out can be seen in exchanges between the two camps, where the Dispensationalist will say that his opponent is *reinterpreting* earlier Scripture, while the non-Dispensationalist will say that the Dispensationalist *misunderstands* earlier Scripture.
+4. Scripture contains an ambiguity in the promise to Abraham. In Genesis 15:18, Abraham is promised land and zera‘ (offspring, seed). zera‘ is a collective-singular word, like the English “fish”. It can refer to one or to many. In Genesis 4:25 and 21:13 it refers to an individual (Seth and Ishmael, respectively). In Genesis 9:9 and 15:5, for example, it refers to many. The Dispensationalist takes the promise to Abraham to be “to many” - the physical descendants of Jacob. But zera‘ is also used in the promise to David in 2 Sam. 7:12-13:
+
+> ... I will raise up your zera‘ after you, who shall come forth from your body, and I will establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever.
+
+Paul sees the promise of zera‘ and kingdom to David and the promise of zera‘ and land to Abraham to be directed to Christ alone. The hermeneutic cannot settle this ambiguity in Paul's favor. The interpreter's reconstruction of authorial intent fixes the "many" before Paul speaks, and the rule forbids Paul to correct it. At most, the rule can accept Paul's "one" alongside the "many." It cannot accept what Paul denies: "it does not say, 'And to offsprings,' as of many; but it says, 'And to your offspring,' that is, to one person, who is Christ" (Gal 3:16).
+
+### The common equation
+
+I have to prepare for whatever position my opponent wishes to propose. That means I have to see if I can find something in common with all the schools. Defeat that and all of them are defeated. The schools disagree about who Israel is, which land, when it is possessed, and how Israel relates to the Church. Those are variables. But formulas were made for managing variables. One claim stays fixed across all three schools:
+
+    Δ ≠ 0
+
+Δ is the covenantal value of physical descent from Jacob among Christ's heirs. It is something an heir descended from Jacob holds under the promise and a Gentile heir does not. Each school gives Δ a different value: title to the land, membership in a restored nation, a role among the nations, or a priestly office. None sets it to zero. The common hermeneutic protects whatever value is chosen, because it forbids later revelation from reducing Δ to zero.
+
+Δ is not every advantage of descent. Paul says the advantage of the Jew is "much, in every way," because "the Jews were entrusted with the oracles of God" (Rom 3:1–2). That advantage is real, but it is not an inheritance among the heirs.
+
+A position is a set of values for these variables:
+
+- The holder: which Israel holds the claim.
+- The entitlement: the value of Δ.
+- The exclusion: what a Gentile in Christ lacks.
+- The warrant: the text that establishes the entitlement.
+- The bodily condition: whether the holder receives it in a mortal body or a resurrected one.
+
+The territory and the time follow from the entitlement.
+
+With the equation, none of the variables matter. The promises were made to Christ alone (Gal 3:16). The heirs are those who belong to him, "heirs according to the promise" (3:29), and among them there is neither Jew nor Greek (3:28). So no value of Δ held under the promise satisfies the equation. A value claimed outside the promise has no warrant in the promise, and it needs a text of its own. Prove that there is no Δ that can satisfy the equation, and Dispensationalism falls.
+
+Under the law, descent did real work. The land was allotted by tribe and clan (Num 26:52–56), and the priesthood passed through Aaron's line. Paul says the law was added "until the offspring would come to whom the promise had been made" (Gal 3:19), and the Messiah had to come from David "according to the flesh" (Rom 1:3; 9:5). Abraham's heirs, though, were never counted by descent: "it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants" (Rom 9:8). The heirs are those who belong to Christ (Gal 3:29), and Paul counts his own descent from Israel as loss (Phil 3:5–8).
+
+Dispensationalism puts flesh in two places where flesh does not belong. It puts flesh in its doctrine so that descent from Jacob keeps a covenantal value among Christ's heirs. In its method, a reconstruction of the original meaning, made by natural human judgment, is given authority to exclude what a later inspired author says. God's meaning is protected from contradiction. Our reconstruction of that meaning is not protected from correction.
+
+### Definition of Israel
+
+There are, by some counts, eight different definitions of Israel:
+
+1. The man, Jacob. (Genesis 32:28; 35:10)
+2. The people descended from Jacob. (Romans 9:3-6)
+3. The whole twelve-tribe nation. (Exodus 19:3–6; 1 Kings 4:1)
+4. The northern kingdom, distinguished from Judah. (1 Kings 12:20; Jeremiah 31:31)
+5. Judah itself, designated as Israel. (2 Chronicles 28:19)
+6. Israel defined by divine promise/election as opposed to mere physical descent. (Romans 9:6-8)
+7. The servant called Israel, who restores Israel. (Isaiah 49:3-6)
+8. The community of believers in Christ, including Jews and Gentiles. (Galatians 6:15-16).
+
+To Israel, the Dispensationalist attaches the adjective “national”, as the recipient of covenant promises. That gives sixteen possible recipients. So the Dispensationalist must specify which definition of Israel is used in each of their doctrinal positions.
+
+### The Land
+
+The Dispensationalist must define the boundaries of the land promised to Abraham. They will use the boundaries given in Genesis which may, or may not, be congruent with the kingdom under Solomon. Paul, however, says that the land Abraham was promised was “the cosmos”, which can mean the whole earth, or even the entire universe.
+
+More importantly, the Dispensationalist must define the timing of when the inheritance of the land is granted. Abraham received no inheritance in the land, "not even a foot's length" (Acts 7:5). Hebrews says that the faithful, Abraham among them, did not receive what was promised, and that they would not be made perfect apart from us (Heb 11:39–40). So no one inherits the land promised to Abraham before Abraham does, and all of the heirs receive it together. The implication of this is that the promised land is entered only through resurrection, which changes the entire tenor of the Dispensationalism I grew up with.
+
+
+## Tactics
+
+### The arguments
+
+1. **Which Israel?** Paul says not all from Jacob are Israel (Rom 9:6), and the children of the flesh are not counted (9:8). A promise to "Israel" has to say which Israel. Title by descent hands the promise to those Paul calls "not Israel."
+2. **The seed is Christ.** The promises were spoken to Abraham and his seed, who is Christ (Gal 3:16). Those who belong to Christ are the heirs (3:29), and among the heirs there is neither Jew nor Greek (3:28). So the heirs hold no entitlement by descent.
+3. **Inspired practice contradicts their hermeneutic.** The apostles read the Old Testament in light of Christ. No inspired reading holds an earlier reading against a later text. "Reinterpretation" presupposes that their reading is the established meaning.
+4. **The number of the seed.** זֶרַע is number-neutral. Paul fixes it as one, and the many as those in the one (Gal 3:16, 29). He does so with the wording of the land promise (Gen 13:15; 17:8). The Davidic promise already uses the word of one person, and Paul names him (2 Sam 7:12–13; Acts 13:23).
+5. **The land is entered only by resurrection or change.** Abraham has not received the promise (Acts 7:5; Heb 11:39–40). Flesh and blood cannot inherit the kingdom (1 Cor 15:50). Yet dispensationalists have mortal sheep inherit it (Matt 25:34).
+6. **A role among the nations.** Peter gives the church the titles and the role God gave the nation at Sinai (Exod 19:6; 1 Pet 2:9). Paul and Barnabas take the servant's commission as their own (Acts 13:47). A second role, held by descent, needs its own text.
+7. **A priestly office by descent.** Christ is a priest "not through a legal requirement concerning physical descent" (Heb 7:16), and there is "no longer any offering for sin" (Heb 10:18). A priesthood by descent that offers for sin conflicts with both texts.
+8. **Their rule makes man the arbiter of meaning.** "Original authorial intent" is the modern interpreter's reconstruction. That reconstruction cannot limit what the Author said through Paul.
+
+### Opening moves
+
+Every version of Dispensationalism needs the rule described under Common Hermeneutic. If the rule fails, every version fails. Some non-dispensationalists reach the same land conclusion, so the rule is not unique to them. The exact wording of the rule is the first thing to get my opponent to commit to, so that no argument can be dismissed as aimed at a stronger rule than he holds.
+
+The rule permits later revelation to clarify timing, means, and stages of fulfillment. Progressives also allow later revelation to add recipients or meanings alongside the original ones. Traditionalists reject added meanings. Neither school allows later revelation to remove the recipient or replace the content of the earlier reading. So progressive revelation, as they hold it, adds to an earlier reading and never corrects it.
+
+**Commitments to get from my opponent before the arguments.**
+
+1. The holder: which precisely defined corporate body holds the title to the land?
+2. The entitlement: what land right does ancestry supply that belonging to Christ does not?
+3. The exclusion: what, specifically, is unavailable to a Gentile heir?
+4. The warrant: which text establishes that difference?
+5. The bodily condition: who inherits the kingdom while remaining mortal, and how is that reconciled with 1 Cor 15:50?
+
+### Values of the equation, and the arguments that answer them
+
+| If my opponent's entitlement is… | His likely warrant | The arguments that answer it |
+| --- | --- | --- |
+| Title to the land, held by the nation by descent (Walvoord) | Gen 13:15; 17:8; Rom 11:29 | Which Israel?; The seed is Christ |
+| Possession of the land by a restored, believing nation in mortal bodies, in the millennium | Ezek 37; Jer 31; Isa 65:20; Matt 25:31–46 | The land is entered only by resurrection or change; Which Israel? (Jer 31 and Ezek 37) |
+| A corporate future or national continuance (Bock) | Jer 31:35–37; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land. Rom 11:28 is their strongest text, and the answer to it is partial (Supporting points). |
+| A role or priority among the nations | Isa 2:2–4; Zech 8:20–23 | A role among the nations |
+| A priestly office in a future temple | Ezek 40–48 | A priestly office by descent |
+| Past privileges | Rom 3:1–2; 9:4–5 | Not an entitlement among the heirs. Their purpose was to bring the Messiah (Rom 9:5), and Paul counts his descent as loss (Phil 3:7–8). |
+| Any of these, defended by "you are reinterpreting" | The common hermeneutic | Inspired practice contradicts their hermeneutic; Their rule makes man the arbiter of meaning |
+
+### Argument: which Israel?
+
+**The argument.** Scripture uses "Israel" in at least the eight senses listed under Definition of Israel. In Rom 9:6 Paul divides Jacob's physical descendants: not all those from Israel are Israel (οὐ γὰρ πάντες οἱ ἐξ Ἰσραὴλ οὗτοι Ἰσραήλ). "From Israel" means descended from Jacob by flesh (9:3, 5, 8; Phil 3:5). So among those from Jacob, some are Israel and some are not. A claim that a promise belongs to "Israel" has to say which.
+
+Adding "nation" does not say which. A nation is a corporate body, and both Israels are corporate. Peter calls the people of God a holy nation (1 Pet 2:9).
+
+Paul says which. The children of the promise are counted as offspring, and the children of the flesh are not, as such, children of God (Rom 9:8). He says it in answer to the charge that the word of God has failed (9:6a).
+
+The two senses are incompatible as definitions of the Israel of the word of God. They share members, namely believing Jews. They disagree about Paul's unbelieving kinsmen, who are from Jacob by flesh and are not counted (9:3; 11:7).
+
+Walvoord, of the revised school, writes that the land is promised to the physical seed of Abraham, but that not all the seed receive it. Then his holder is some of the physical seed, and the question is which part and by what criterion. Rom 9:8 gives the criterion: promise, not flesh. So the question for my opponent: does the promise to Abraham belong to the Israel Paul calls Israel, or to the Israel Paul calls "not Israel"?
+
+**Their reply.** Rom 9:4 says the promises belong to the Israelites, Paul's kinsmen according to the flesh, including those he grieves over (9:3).
+
+**The answer.** One ὧν governs the list in 9:4, and the list includes the adoption. Yet 9:8 says the children of the flesh are not, as such, children of God. So what belongs to the nation corporately does not belong to each member by descent. Rom 9:6 is Paul's qualification of 9:4.
+
+**Their reply.** "Not Israel" means not true Israel spiritually. Those Jews remain Israel nationally, and the land promise belongs to the national sense.
+
+**The answer.** Then the land promise is held by people Paul says are not Israel, and "national Israel" is the Israel of the flesh under another name. In Rom 9:6–13, Paul's answer to the failed-word charge is not that the promise is postponed. It is that the promise never belonged to all from Israel. Whatever "all Israel will be saved" means (11:26), those saved are saved as the election, by faith. The hardened can be grafted in again if they do not continue in unbelief (11:23), and then they belong to the election too.
+
+So a corporate title by descent needs a text of its own. "Israel" alone does not supply it, because Paul has shown that "Israel" in the word of God does not mean all from Jacob. The burden is theirs.
+
+**Their reply.** The believing remnant is from Jacob, so the Israel of the promise lies inside Jacob's line.
+
+**The answer.** "Not all X are Y" means some X are not Y. It says nothing about whether every Y is an X. The containment is an added premise. Paul's criterion is promise, not descent (9:8), and he illustrates it with Isaac, who is not from Jacob (9:7–9). Paul does not call Isaac "Israel," so that the counted seed and the Israel of 9:6 are one group is an inference from the parallel between 9:6 and 9:7–8. Paul then applies Hosea's "not my people" and "sons of the living God" to those called from the Gentiles as well as the Jews (9:24–26). Who is counted is the subject of the seed argument (Gal 3:28–29).
+
+**Applied to Jer 31:35–37 and Ezek 37:21–28.** These are the texts my opponent will cite for national continuance and restoration. Jer 31:36 guarantees that the offspring of Israel will not cease from being a nation before God. Ezek 37 restores Israel as one nation under David. In both, the question is the same: which Israel? Each text they bring for a corporate title by descent raises it again. Jer 31:35–37 is God's guarantee that his word to Israel stands, and Rom 9:6 is Paul's defense that the word of God has not failed. They must show that the Israel of Jer 31 is the Israel of the flesh, which Paul says is not the Israel of that word. In Ezekiel's own vision, sojourners become native-born and inherit within the tribes (47:22–23), so restored Israel is not defined by descent there either.
+
+### Argument: the seed is Christ
+
+**The argument.** Dispensationalists define Israel by descent from Jacob and place Christ inside it. Paul defines the seed as Christ and places Jacob, and everyone else counted, in relation to him. The promises were spoken to Abraham and to his seed, who is Christ (Gal 3:16). The membership rule is Gal 3:29: if you belong to Christ, you are Abraham's seed and heirs according to promise.
+
+The heir is named before Jacob exists. Jacob is an heir because he is counted in that seed (Heb 11:9). He is not the source of it.
+
+**Their reply.** Christ is the promised seed, and believing Jews and Gentiles inherit through him. Within that redeemed humanity, God fulfills a territorial promise to a restored Israel. Gal 3:29 itself has many heirs, so "not as of many" in 3:16 cannot exclude every collective recipient.
+
+**The answer.** Correct: the negation alone does not exclude a collective in Christ. The question is what entitlement descent supplies in addition to belonging to Christ, and where Scripture establishes it.
+
+Paul answers that question in the verse before the membership rule. In the matter of sonship and heirship (3:26, 29), there is neither Jew nor Greek, for all are one in Christ Jesus (3:28). Walvoord writes that "the promise of the land is not given to Gentiles." That is a distinction between Jew and Greek in what the heirs inherit, which is the distinction 3:28 denies.
+
+**The precise dispute.** Does Gal 3:28 exclude an ethnically restricted part of the Abrahamic inheritance, or only ethnic restrictions on becoming an heir? The heirs of 3:29 are heirs "according to promise," and the promise Paul quotes in 3:16 is the land formula (see the number-of-the-seed argument). So the inheritance in view includes the land, and an ethnic restriction on part of it is a distinction among the heirs.
+
+**Their reply.** Gal 3:28 does not erase every distinction, since male and female remain.
+
+**The answer.** Male and female remain as facts. What 3:28 denies is that the distinction counts in the matter at hand, which is who are sons and heirs and what they inherit. A territorial entitlement assigned by descent is a distinction in heirship.
+
+**Their second reply.** Christ comes from Israel according to the flesh (Rom 9:5).
+
+**The answer.** Paul qualifies it with "according to the flesh." Three verses later, the children of the flesh are not the ones counted (Rom 9:8). The relation that runs from Jacob to Christ is the one Paul says does not decide who is counted. The relation that decides runs from Christ to his people.
+
+**What the heirs inherit.** Everything promised to Abraham is promised to Christ, because the promises were spoken to Abraham and to his seed, who is Christ (Gal 3:16). The Father says to the Son, "I will make the nations your heritage (κληρονομίαν), and the ends of the earth your possession" (Ps 2:8). Christ is the one "whom he appointed heir of all things" (Heb 1:2).
+
+Abraham's inheritance is the same scope. Paul calls it "the promise that he would inherit the world" (Rom 4:13). In Genesis that inheritance includes the land ("to give you this land to possess," Gen 15:7, LXX κληρονομῆσαι), the cities of his enemies ("your offspring shall possess the gate of their enemies," Gen 22:17, LXX κληρονομήσει), and the nations ("the father of many nations," Gen 17:5, quoted in Rom 4:17–18).
+
+Those who belong to Christ are "joint heirs with Christ" (Rom 8:17). Paul tells the Corinthians that "all things are yours, whether … the world or life or death or the present or the future" (1 Cor 3:21–22), and the word there is κόσμος. So a territorial entitlement held by descent would be a part of Christ's inheritance held apart from Christ.
+
+**Their reply.** The "world" in Rom 4:13 means the nations to be blessed. The verse says nothing about the land.
+
+**The answer.** Paul uses the language of inheritance, which Genesis uses for the land (Gen 15:7). And he names the recipients as "Abraham or … his descendants," the same recipients as the land promise (Gen 13:15; 17:8). They must explain why this promise of inheritance, to these recipients, leaves out the land.
+
+### Argument: inspired practice contradicts their hermeneutic
+
+**The argument.** Their rule, that the earlier passage fixes the recipient and content, is contradicted by inspired practice. The apostles read the Old Testament in light of Christ (Luke 24:27; Gal 3:16). Paul reads Genesis and finds the counted seed and the uncounted in it: Isaac counted and Ishmael not, Jacob counted and Esau not (Rom 9:7–13). Ask my opponent to produce one inspired reading that holds an earlier reading against a later text.
+
+**Their reply.** No hermeneutic is stated in Scripture, yours included.
+
+**The answer.** Scripture states one: understanding is given by the Spirit. Christ "opened their minds to understand the scriptures" (Luke 24:45). "When one turns to the Lord, the veil is removed. Now the Lord is the Spirit" (2 Cor 3:16–17). "Those who are unspiritual do not receive the gifts of God's Spirit, for they are foolishness to them, and they are unable to understand them because they are spiritually discerned" (1 Cor 2:14). Inspired practice shows what that understanding looks like: the apostles read the Old Testament in light of Christ.
+
+The texts they would cite for their own rule establish something else:
+
+- Immutability texts (Ps 89:34; Rom 11:29; Gal 3:17) state a doctrine both sides hold. Holding the doctrine without the rule is possible, so the doctrine does not entail the rule.
+- Integrity texts (Matt 5:18; John 10:35) and no-addition texts (Deut 4:2; Prov 30:6; Rev 22:18–19) govern the words, not how the words are read. A ban on additions, read as a hermeneutic, condemns the progressive half of the tradition.
+- Testing texts (Deut 13:1–5; 18:20–22; Isa 8:20; Acts 17:11) judge an unaccepted claimant by accepted Scripture. They do not rank one inspired text over another. Both sides accept Paul, and 2 Pet 3:16 counts his letters among the Scriptures.
+
+The testing texts require agreement, and agreement runs both ways. Their rule runs one way: the earlier passage fixes the content and the later text must conform. No text states that one-way relation between two inspired texts.
+
+**Their reply.** The New Testament never reinterprets the Old. Vlach says there is no example of a New Testament passage overriding the original meaning of an Old Testament text.
+
+**The answer.** The charge presupposes that their local reading is the established meaning of the promise. That is the point in dispute. Nothing is reinterpreted. Paul reads the promise consistently with the whole.
+
+The local context of the land promise gives a many: "as the dust of the earth" (Gen 13:16), "throughout their generations" (Gen 17:7). Paul keeps the many and identifies them as those who belong to the one (Gal 3:16, 29). That agrees with the rest of Genesis: Abraham is the father of many nations (Gen 17:5, quoted in Rom 4:17), and in him all the families of the earth are blessed (Gen 12:3, quoted in Gal 3:8). Their local reading has no presumptive authority against that global reading. To make the charge stick, they must first establish from the whole corpus that an entitlement by descent was promised.
+
+**How they keep the charge alive.** In practice it works as heads I win, tails you lose. If Paul agrees with their reading, the New Testament "does not reinterpret." If Paul disagrees, his reading is reclassified as application, analogy, an added sense, or a partial quotation, and the New Testament still "does not reinterpret." They fix the meaning before Paul speaks and then measure Paul by it.
+
+**Their way out.** Keep every sense at once. Feinberg recognizes multiple senses of "seed of Abraham." On that view the seed is both many and one, each sense gets its own fulfillment, and nothing is reinterpreted.
+
+**The answer.** Gal 3:16 does not only affirm "one." It denies "many": not to seeds, as of many, but as of one. A "many" that holds the promises apart from the one is the reading the verse excludes.
+
+**Their rule has no failure condition.** A text that would count against it is read through the rule first. Gal 3:16 becomes Paul quoting only the part about Gentile salvation. Rom 9:6 becomes a remnant inside Jacob's line. The invariance test fails if someone shows a reading that changes with the entry point.
+
+### Argument: the number of the seed
+
+**The argument.** זֶרַע is number-neutral: a collective singular that can refer to many or to one person. Gen 4:25 uses it of Seth, one son. In the land promises the number is fixed by context, not by the clause: Gen 13:15 says "to you and to your seed," and the collective comes from the next verse. The dispensationalist takes the local context as final. Paul fixes the number as one: not to seeds, as of many, but as of one (ὡς ἐφ’ ἑνός, Gal 3:16). He then defines the collective as those who belong to that one (Gal 3:29). The question is who has the authority to fix the reference of the promise: an interpreter reading by local context, or an inspired author.
+
+**Their reply.** Context fixes it. The land promise in Gen 13:15 is followed at once by "I will make your seed as the dust of the earth" (13:16). Paul also uses the collective sense himself (Gal 3:29; Rom 4:18).
+
+**The answer.** Paul keeps the collective and places it in the one. Genesis itself uses the word both ways, so local context in one passage does not settle the reference of the promise across Genesis. Plural pronouns mark a collective reading where they occur (Gen 15:13). Whether singular pronouns mark an individual is disputed. T. D. Alexander and C. John Collins argue that they do, which would make Gen 22:17b ("his enemies") an individual seed inside Genesis itself. A rule that fixes meaning by local context alone cannot close the question. The one inspired author who closed it closed it against them.
+
+**The same word in the Davidic promise.** God promises David, "I will raise up your offspring (זֶרַע) after you, who shall come forth from your body, and I will establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever" (2 Sam 7:12–13). There the זֶרַע who receives the kingdom is one person. Paul names him: "Of this man's posterity God has brought to Israel a Savior, Jesus, as he promised" (Acts 13:23). He also cites "the holy promises made to David" for Christ's resurrection (Acts 13:34). Dispensationalists agree that the throne of 2 Sam 7 is Christ's. So they already read זֶרַע in a covenant promise as one person, fulfilled in Christ. Gal 3:16 reads the זֶרַע of the Abrahamic promise the same way.
+
+**Their reply.** The זֶרַע of 2 Sam 7:12–13 is Solomon, who built the temple; 7:14 speaks of his iniquity.
+
+**The answer.** Solomon is one person too. The promise of a kingdom forever is not kept in Solomon, and Paul says God brought the Savior from David's posterity "as he promised." Either way, the זֶרַע of the Davidic promise is one person.
+
+**Paul quotes the land-promise covenant.** The wording of Gal 3:16, καὶ τῷ σπέρματί σου, matches the land formula in Gen 13:15 and 17:8 (LXX). Paul argues from a covenant (διαθήκη) already ratified (Gal 3:15, 17). Gen 15:18 says the Lord made a διαθήκη with Abram, then gives the land to his seed. Gen 17:7–8 joins "I will establish my διαθήκη" to καὶ τῷ σπέρματί σου and the land of Canaan. Gen 22:16–18 is an oath (κατ᾽ ἐμαυτοῦ ὤμοσα) and reads ἐν τῷ σπέρματί σου, not καί. An oath can confirm a covenant without naming it, and Heb 6:13–17 treats the oath of Gen 22 as confirming the promise. So the vocabulary is cumulative evidence for the land texts, not a rule that excludes Gen 22.
+
+**Their reply.** C. John Collins, a Reformed scholar at Covenant Theological Seminary and not a dispensationalist, argues that Paul drew on Gen 22:18, not the land texts ("Galatians 3:16: What Kind of Exegete Was Paul?", *Tyndale Bulletin* 54.1, 2003). Dispensationalists such as Vlach use his argument. His grounds for Gen 22:18:
+
+- It is one of the blessing texts, and it has "all the nations," which ties it to Gal 3:8.
+- It has the dative of σπέρμα.
+- Following T. D. Alexander, the singular pronoun in Gen 22:17b ("his enemies") marks an individual offspring.
+- Ps 72:17 applies the Abrahamic blessing to an individual king.
+
+He sets aside the land texts for two reasons: the land is local, so it would not easily serve Paul's point about the Gentiles; and the land texts are not among the blessing texts. He cites F. F. Bruce's remark that the land plays no part in the argument of Galatians.
+
+**The answer.** The wording and the covenant vocabulary both point to the land texts, and Collins acknowledges the ἐν/καί problem. The dative of Gen 22:18 is governed by ἐν ("in your seed"), not καί ("and to your seed"). Gal 3:8 is a separate quotation; it does not make Gen 22:18 the source of 3:16.
+
+His first reason for setting aside the land texts assumes the land promise is local and ethnic, which is the premise in dispute. Ezek 47:22–23 already gives Gentiles an inheritance in the land, as native-born. Paul uses the land promise for the Gentiles: they are heirs according to promise (Gal 3:29), and the promise is that Abraham would be heir of the world (Rom 4:13, 16).
+
+Bruce's remark fails at Gal 3:18, where Paul argues about the inheritance: "if the inheritance (ἡ κληρονομία) comes by the law, it no longer comes by promise." The LXX uses the same word family for the land promise: God brought Abram out "to give you this land to inherit" (κληρονομῆσαι, Gen 15:7). The inheritance Paul argues about is the inheritance the land texts promise.
+
+The pronoun argument rests on the Hebrew of Gen 22:17b. The LXX does not carry it: it reads τὰς πόλεις τῶν ὑπεναντίων, "the cities of the enemies." Paul read Hebrew (Phil 3:5), so this weakens the pronoun argument without refuting it, and the syntax behind it is contested.
+
+### Argument: the land is entered only by resurrection or change
+
+**The argument.** God gave Abraham no inheritance in the land, not even a foot's length, but promised to give it to him and to his offspring after him (Acts 7:5). Israel's tenure of the land under Moses was held on the conditions of Lev 26 and Deut 28, and it was lost. That tenure does not exhaust the promise to Abraham personally, which he has not received. Some of the faithful obtained promises in history (Heb 11:33). But none of them received the promise (11:39), the better, heavenly country they sought (11:16), and they are not made perfect apart from us (11:40). So the promise is kept to Abraham at the resurrection, together with those who share it.
+
+The land he receives is the land of the kingdom, where he reclines with Isaac, Jacob, and many from east and west, while the sons of the kingdom are thrown out (Matt 8:11–12). Flesh and blood cannot inherit the kingdom of God (1 Cor 15:50), so entry is by resurrection or by the change at Christ's coming (15:51–52).
+
+The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners of Ezek 47:22–23. Resurrection fixes the condition of inheriting. Gal 3:28–29 fixes its distribution. Together they leave no inheritance for a descent group to hold.
+
+**Their reply.** The righteous have already been made perfect (Heb 12:23), so "made perfect" in 11:40 is not the fulfillment of the land promise.
+
+**The answer.** τελειόω has several senses, and one is fulfillment: "in order to fulfill the scripture (ἵνα τελειωθῇ ἡ γραφή)" (John 19:28). Hebrews 11 is about the promise to Abraham that remains unfulfilled (11:13, 39), so in 11:40 the sense is the fulfillment of that promise. Hebrews 12 is about access to God. At Sinai, no one could approach and live: "If even an animal touches the mountain, it shall be stoned to death" (12:20). At Zion, we have come to God and to "the sprinkled blood" of Jesus (12:22–24). By a single offering Christ "has perfected for all time those who are sanctified" (10:14), so that "we have confidence to enter the sanctuary by the blood of Jesus" (10:19). The perfection of 12:23 is that access, not the delivery of the land promise.
+
+**Their reply.** "Thus the LORD gave to Israel all the land that he swore to their ancestors to give them; and having taken possession of it, they settled there" (Josh 21:43). "Not one of all the good promises that the LORD had made to the house of Israel had failed; all came to pass" (21:45). So Israel inherited the land before Abraham.
+
+**The answer.** Three things answer it.
+
+- What they were given, they did not keep. Their tenure was held under the law, on the conditions of Lev 26 and Deut 28, and it was lost. The loss does not void the promise, because the law "which came four hundred thirty years later, does not annul a covenant previously ratified by God, so as to nullify the promise" (Gal 3:17). "For if the inheritance comes from the law, it no longer comes from the promise; but God granted it to Abraham through the promise" (Gal 3:18). That is the only way the promise to Abraham can still be fulfilled.
+- If they had the inheritance under the law, they had it before Abraham. But Abraham has not received it (Acts 7:5), and the faithful are not made perfect apart from us (Heb 11:39–40).
+- Hebrews addresses Joshua directly: "For if Joshua had given them rest, God would not speak later about another day" (Heb 4:8).
+
+**Their reply.** The land and the heavenly city are two promises. Walvoord holds that the land concerns the future kingdom on earth and the city concerns eternity, and that Abraham believed both.
+
+**The answer.** Heb 11:9–10 joins them. Abraham sojourned in the land of promise, with Isaac and Jacob, heirs with him of the same promise, for (γάρ) he was looking for the city with foundations. His sojourning in the land is explained by the city he awaited.
+
+**Their reply.** Believing Jews and Gentiles who survive the tribulation enter the millennium in mortal bodies and hold the land. 1 Cor 15:50 concerns the eternal state.
+
+**The answer.** Their own reading of Matt 25 contradicts that restriction. Dispensational writers such as Thomas Ice hold that the sheep of Matt 25:31–46 are tribulation believers who enter and populate the millennium in natural bodies. Jesus says to the sheep, "inherit the kingdom" (κληρονομήσατε τὴν βασιλείαν, Matt 25:34). Paul says flesh and blood cannot inherit the kingdom of God (οὐ δύναται κληρονομῆσαι βασιλείαν θεοῦ, 1 Cor 15:50). Same verb, same noun. Their reading has flesh and blood doing what Paul says it cannot do.
+
+**Their reply.** The kingdom of Matt 25:34 is the millennial phase; the kingdom of 1 Cor 15:50 is the eternal phase.
+
+**The answer.** Naming two phases does not distinguish the inheritance conditions. They owe a text that does. Matt 25:46 sends the same sheep into eternal life, so the inheritance of 25:34 issues in the life Paul says requires transformation.
+
+**Their reply on Isaiah.** Isa 65:20 has death in the coming kingdom. They read 65:17–25 as a new creation that unfolds in stages, so the passage covers both a millennium and the eternal state.
+
+**The answer.** The passage opens with new heavens and a new earth (65:17), the frame of Rev 21:1. Beale argues that 65:20 belongs to the eternal new creation on these grounds: the eternal new-creation context of 65:17–19 and 65:21–25; the use of Gen 3 in Isa 65; Isaiah's use of Isa 25:7–10, where death is swallowed up; Revelation's figurative use of Isaiah in Rev 21:1–22:4; and the irreversible character of the age to come. On that reading the hundred-year language is a figure for the absence of untimely death. Absence of untimely death is not, by itself, absence of death, so the case rests on the context and the figurative reading, not on 65:20 alone. The burden on the dispensationalist is to show from the text where the stages divide.
+
+### Argument: a role among the nations
+
+**The argument.** At Sinai God gave Israel its role among the nations: "you shall be for me a priestly kingdom and a holy nation" (Exod 19:6). Peter gives that role to the church: "But you are a chosen race, a royal priesthood, a holy nation, God's own people, in order that you may proclaim the mighty acts of him who called you out of darkness into his marvelous light" (1 Pet 2:9). The purpose clause is the role: to declare God's acts. Paul and Barnabas apply the servant's commission to themselves: "I have set you to be a light for the Gentiles, so that you may bring salvation to the ends of the earth" (Acts 13:47, quoting Isa 49:6). So the role among the nations belongs now to those in Christ.
+
+**Their reply.** Peter writes to Jewish believers, "the exiles of the Dispersion" (1 Pet 1:1).
+
+**The answer.** His readers "were ransomed from the futile ways inherited from your ancestors" (1:18). They had "already spent enough time in doing what the Gentiles like to do," including "lawless idolatry" (4:3). Once they "were not a people" (2:10). Those are Gentiles.
+
+**Their reply.** Israel was a priestly kingdom while it also had a restricted priesthood (Exod 19:6; 28:1). So the church can be a holy nation while Israel keeps a particular role.
+
+**The answer.** Then my opponent must name the role and the text that assigns it to descent after Christ. The role the prophets describe is declaring God's ways to the nations (Isa 2:3; Zech 8:23). Peter and Paul assign that role to those in Christ. A second role, held by descent, needs its own text.
+
+### Argument: a priestly office by descent
+
+**The argument.** In Ezek 44:15 the Zadokite priests are chosen because they "kept the charge of my sanctuary when the people of Israel went astray from me." The text names their descent, but the reason it gives for choosing them over the other Levites, who share that descent, is faithfulness. Hebrews says Christ became a priest "not through a legal requirement concerning physical descent, but through the power of an indestructible life" (Heb 7:16). It also says, "Where there is forgiveness of these, there is no longer any offering for sin" (Heb 10:18). A priestly office held by descent, with sin offerings (Ezek 43:19–25; 44:27), conflicts with both texts.
+
+**Their reply.** Christ's high priesthood is permanent, and the Zadokite ministry is a subordinate, ceremonial service in a future temple (Whitcomb).
+
+**The answer.** Naming two kinds of priestly service does not establish that Hebrews permits the second. My opponent must show from Hebrews that a priesthood by physical descent, offering for sin, continues after Christ. Hebrews 7:16 excludes physical descent as the ground of the priesthood that now stands.
+
+### Argument: their rule makes man the arbiter of meaning
+
+**The argument.** Their rule fixes meaning by the original authorial intent of the human writers. Vlach cannot question those authors. He infers their intent from the words in context. So in practice, "original authorial intent" means the modern interpreter's reconstruction. That makes a man's reconstruction the measure of what God said, and it gives that reconstruction a presumptive authority it has not earned.
+
+**The debate form.** Does your reconstruction of the earlier author's understanding impose a limit that the later inspired text does not impose? The specific case: the reconstruction reads the seed of the land promise as collective, from local context (Gen 13:16). The later inspired text identifies the seed as one person, Christ, and the collective as those in him (Gal 3:16, 29).
+
+**Their reply.** The human author's intent is God's intent, expressed through him. One meaning, two authors. Prophets may not have known the timing or means, but they did not promise anything false.
+
+**The answer.** Nothing false was promised, and nothing is replaced. What fails is the reconstruction that bounds God's meaning by the human speaker's grasp. Scripture shows God's meaning exceeding that grasp:
+
+- The prophets searched to learn what person and time the Spirit in them was indicating (1 Pet 1:10–12).
+- Daniel heard and did not understand, and was told the words were sealed (Dan 12:8–9).
+- Caiaphas meant political expediency. John says he prophesied, without knowing it, that Jesus would die for the nation and to gather God's scattered children (John 11:49–52).
+
+These texts justify reading earlier revelation by later revelation. Gal 3:16 identifies the recipient of the promise. A reconstruction that excludes that identification has to be established from the whole corpus before it can be used against Paul.
+
+**The Author who can be asked.** The prophets spoke from God as they were carried along by the Holy Spirit (2 Pet 1:21), and the Spirit of Christ was in them (1 Pet 1:11). That Author has answered in later Scripture. Gal 3:16 is his statement of what "to your seed" meant. Their rule sets aside the one statement of intent available from the Author who knows, and puts in its place a modern reconstruction of what a human author, who may not have known, supposedly intended.
+
+### Supporting points
+
+**Two rules where Paul uses one.** They exclude Ishmael and Esau by restricting the line to Isaac and Jacob, who were selected by God's word (Gen 21:12; 25:23). That is the promise rule of Rom 9:8. They then switch to descent inside Jacob's line. One rule covers Abraham (Rom 4:11, 13), Isaac (9:9), and Jacob (9:11–13). A promise to the patriarchs personally plus a nation constituted later is coherent. The objection to it is that it uses two rules where one does the work.
+
+**"Descendants of Jacob" does not cover every named recipient.** The land promise is spoken to Abraham (Gen 13:15; 17:8) and to Isaac (Gen 26:3). When it passes to Jacob, it is the land given to Abraham and Isaac (Gen 35:12). Isaac and Jacob are heirs with Abraham of the same promise (Heb 11:9). Later the promise is spoken to the nation as well (Exod 6:6–8). So "descendants of Jacob" cannot define every recipient, though it can name a later one.
+
+**Neither descent nor the sign determines standing.** Ishmael had both and was excluded (Gen 17:19–26). Jer 9:25–26 lists Edom and Judah among those circumcised merely in the flesh. Abraham was counted righteous before circumcision, and the sign sealed what he already had (Rom 4:10–11).
+
+**Ezek 47 makes ancestry unnecessary for land inheritance, in their own text.** Sojourners who live among Israel receive an inheritance as native-born, in the tribe where they live (Ezek 47:21–23). Under Moses, land passed by tribe and clan (Num 26:52–56). The tribal organization remains, but membership in a tribe for inheritance comes by residence, not ancestry. What remains is the label "sojourner," which records origin only. Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
+
+**Rom 11:26–29 gives them no land.**
+
+- Election in 11:28 has to include the hardened for their reading. Paul's earlier uses all pick out some within physical Israel against the rest: 9:11 (κατ’ ἐκλογήν), 11:5 (κατ’ ἐκλογήν), and 11:7, where the election obtained it and the rest were hardened. The earlier uses weigh against their reading of 11:28. They do not settle it alone, since 11:28 contrasts enemies and beloved in one clause.
+- Read as ethnic Israel, "all Israel will be saved" (11:26) gives a future conversion of Jews, which many non-dispensationalists hold. The covenant Paul quotes (Isa 59:20–21; 27:9) ends in taking away their sins. It mentions no land or nationhood.
+- Calling in Rom 9 separates people inside the line (Jacob over Esau, 9:12) and includes people outside it (from the Gentiles, 9:24). They must show that calling in 11:29 means something different.
+
+**Isaiah already has two Israels.** The servant is named Israel (Isa 49:3), and his task is to bring Jacob back and restore Israel (49:5–6). The passage keeps a corporate Israel that the servant restores, and it names the servant Israel too. Matt 2:15 applies Hos 11:1, said of Israel, to Jesus.
+
+**Gal 6:16: Paul has already named the people of Isaiah 54.** "As for those who will follow this rule—peace be upon them, and mercy, and upon the Israel of God." The grammar does not decide whether the Israel of God is a second group. The last καί can be copulative ("and upon") or explicative ("that is, upon"), and the copulative is more common. The context decides it. "Peace" and "mercy" together come from Isa 54:10: "my steadfast love shall not depart from you, and my covenant of peace shall not be removed." That promise is made to the barren woman of 54:1. Paul has already quoted Isa 54:1 in Gal 4:27 and named her children: "Now you, my friends, are children of the promise, like Isaac" (4:28). So on Paul's own reading, the people to whom Isaiah 54 promises peace and mercy are the church. The verse just before the blessing also excludes a second group defined by the flesh: "For neither circumcision nor uncircumcision is anything; but a new creation is everything!" (6:15).
+
+- *Their reply:* "Peace and mercy" comes from somewhere else, such as "peace be upon Israel" (Ps 125:5; 128:6). *The answer:* Paul has already quoted Isaiah 54 in this letter. Beale finds "peace" and "mercy" combined only three times in the Hebrew Old Testament, and all three are promises to Israel in the restoration (*Biblica* 80, 1999). On any of them, the recipient is restored Israel, and Paul has already said who restored Israel's children are (Gal 4:28).
+- *Their reply:* Gal 4:27 is an analogy, not an identification. *The answer:* Paul writes "it is written" and then states an identity: "you … are children of the promise." Reclassifying that as analogy is the move described under inspired practice.
+
+**Phil 3 counts descent as loss.** "We are the circumcision," who put no confidence in the flesh (3:3). Paul lists ἐκ γένους Ἰσραήλ among his credentials (3:5) and counts it loss for Christ (3:7–8). His goal is the resurrection (3:11), and our citizenship is in heaven, awaiting the transformation of our bodies (3:20–21). This counts descent as no ground of righteousness. Excluding a national role among the redeemed needs the texts of the seed and resurrection arguments.
+
+### Cautions
+
+Each of these claims was tried and failed, or invites a reply that wins.
+
+- **Do not try to show a cancelled commitment.** Nothing is cancelled. The burden is on them to establish, from the whole corpus, that the entitlement by descent was promised.
+- **Do not say "if the singular was not in the passage, Paul reinterprets."** That grants their framing. Their local reading has not been established as the passage's meaning.
+- **Do not say זֶרַע can be singular or plural in the offspring passages.** It is grammatically singular there; the plural occurs only in the agricultural sense (1 Sam 8:15). Say its reference can be one or many.
+- **Do not reduce Collins's case to the pronoun.** He also argues from Gal 3:8, the dative, and Ps 72:17.
+- **Do not say a number-neutral word has no fixed meaning in the land promises.** Local context there points to a collective. Paul keeps the collective and places it in the one.
+- **Do not rest an argument on Gen 22:17 ("his enemies") alone.** Alexander and Collins argue that singular pronouns with זֶרַע mark an individual. Their case is published and contested, and the LXX drops the pronoun. Use it as support, not as the load.
+- **Do not call Gal 3:16 a verbatim quotation of Gen 15:18.** The LXX of 15:18 lacks καί. Gen 15:18 is the ratification Paul argues from. Gen 13:15 and 17:8 supply the exact wording.
+- **Do not use the absence of διαθήκη to exclude Gen 22.** An oath can confirm a covenant (Heb 6:13–17).
+- **Do not say the negation in Gal 3:16 excludes every collective.** Gal 3:29 has many heirs. The negation excludes a many that holds the promises apart from the one; Gal 3:28 excludes descent as a distinction among the heirs.
+- **Do not use Esau as someone from Jacob's line.** Esau is Jacob's brother. For someone from Jacob not counted, use Paul's unbelieving kinsmen (Rom 9:3; 11:7).
+- **Do not say Paul calls Isaac "Israel."** He calls him the counted seed.
+- **Do not argue Gal 6:16 from the grammar.** The last καί can be copulative or explicative, and the copulative is more common. Argue from Paul's use of Isaiah 54 (Gal 4:27–28).
+- **Do not let "national" stand as an answer to "which Israel?"** A nation is a corporate body, and both Israels are corporate.
+- **Do not say Rom 9 alone proves no corporate promise remains.** It removes descent as the definition of the Israel of the word. A corporate title by descent then needs its own text, and the burden is theirs.
+- **Do not treat the election and the hardened as permanently separate groups.** The hardened can be grafted in again (Rom 11:23).
+- **Do not say Scripture records Esau's circumcision.** It follows from Gen 17:12 but is not narrated. Use Jer 9:25–26 for Edom.
+- **Do not make the covenant sign the mechanism of inclusion.** Exod 12:48 and Gen 17:12–13 show membership in the household, not heirship. Ishmael bore the sign and was excluded.
+- **Do not rest the heart criterion on Ezek 47 alone.** Ezek 47 states residence and family. The heart comes from Ezek 44:9 with 36:26, and the insufficiency of the flesh from Ishmael and Jer 9:25–26.
+- **Do not say Ezek 47 abolishes the tribes.** The sojourners inherit within named tribes.
+- **Do not say ὧν is repeated before each item in Rom 9:4.** One ὧν governs the list. The argument is from 9:8, not from the grammar of ὧν.
+- **Do not say the promises were addressed only to the patriarchs.** Exod 6:6–8 speaks the land promise to the nation.
+- **Do not say no one receives anything promised before Abraham.** Heb 11:33 has believers obtaining promises in history. The claim is about the promise of 11:39.
+- **Do not say Israel's earlier tenure was unrelated to the promise.** It was held on the conditions of Moses and does not exhaust the promise to Abraham personally.
+- **Do not cite Beale's conclusion without his argument.** Absence of untimely death is not, by itself, absence of death.
+- **Do not demand a textual reason for reading Ezek 37's graves figuratively.** Ezek 37:11 supplies one.
+- **Do not call the two senses of Israel incompatible as sets.** They share members. They are incompatible as definitions of the Israel of the word of God.
+- **Do not argue that authorial intent is unknowable.** That proves too much, since every reader infers intent from text, including readers of Paul. Argue that the reconstruction imposes a limit the later inspired text does not.
+- **Do not say God fixed the meaning of "seed" after the fact.** That hands them the reinterpretation charge. Say their local reading is not the established meaning, and Paul reads the promise consistently with the whole.
+- **Do not stop at "their rule is not stated in Scripture."** Follow it with the hermeneutic Scripture does state: understanding is given by the Spirit (Luke 24:45; 2 Cor 3:16–17; 1 Cor 2:14), and inspired practice shows it.
+- **Do not argue from what God should have said.** Claims like "if X were true, Hebrews would say so" are arguments from silence and presume to know what the text ought to contain.
+- **Phil 3:15 can be quoted back.** It says correction comes from God. It does not say which side is mature.
+
+### Durability
+
+The arguments most likely to survive a later, stronger reviewer are the ones whose load rests on textual fact. Claims of textual fact can be checked against the fixed text. Claims of inference stay open.
+
+| Argument | Rests on textual fact | Most exposed inference |
+| --- | --- | --- |
+| Which Israel? | Rom 9:3–4, 6, 8: some from Jacob are not Israel; the children of the flesh are not counted | That Rom 9:6 governs "Israel" in Jer 31 and Ezek 37 |
+| The seed is Christ | Gal 3:16 says "not to seeds, as of many"; Gal 3:28–29 | That 3:28 excludes an ethnically restricted part of the inheritance, not only ethnic restrictions on becoming an heir |
+| Inspired practice | Luke 24:27, 45; 2 Cor 3:16–17; Gal 3:16; Rom 9:7–13 | Shares the Gal 3:16 premise with the seed argument, so it is not independent of it |
+| The number of the seed | זֶרַע is a collective singular; Gal 3:16 matches the land formula in Gen 13:15 and 17:8; Gal 3:18 argues about the inheritance (κληρονομία) | Which Genesis promise Paul quotes, and how his identification of the seed governs its collective heirs |
+| Resurrection or change | Acts 7:5; Heb 11:9–10, 13, 39–40; Matt 8:11–12; Matt 25:34, 46; 1 Cor 15:50 | That inheriting the kingdom in Matt 25:34 is the inheritance for which Paul requires transformation |
+| Man the arbiter | 1 Pet 1:10–12; Dan 12:8–9; John 11:49–52; Gal 3:16 | That the reconstruction imposes a limit Gal 3:16 does not |
+
+Textual facts are fixed only for a fixed corpus. Every verdict holds for a given version of corpus.md and criteria.md. A newly accepted text means a new corpus version, and every verdict is reopened against it. A new text cannot change what the existing texts say. It can change the reading built on them.
