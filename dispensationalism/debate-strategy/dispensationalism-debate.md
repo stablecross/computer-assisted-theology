@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 3
+Version 4
 
 ## Introduction
 
@@ -119,9 +119,9 @@ The rule permits later revelation to clarify timing, means, and stages of fulfil
 | --- | --- | --- |
 | Title to the land, held by the nation by descent (Walvoord) | Gen 13:15; 17:8; Rom 11:29 | Which Israel?; The seed is Christ |
 | Possession of the land by a restored, believing nation in mortal bodies, in the millennium | Ezek 37; Jer 31; Isa 65:20; Matt 25:31–46 | The land is entered only by resurrection or change; Which Israel? (Jer 31 and Ezek 37) |
-| A corporate future or national continuance (Bock) | Jer 31:35–37; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land. Rom 11:28 is their strongest text, and the answer to it is partial (Supporting points). |
+| A corporate future or national continuance (Bock) | Jer 31:35–37; Jer 32:37–40; Ezek 37:16–24; Matt 19:28; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land. Rom 11:28 is their strongest text, and the answer to it is partial (Supporting points). |
 | A role or priority among the nations | Isa 2:2–4; Zech 8:20–23 | A role among the nations |
-| A priestly office in a future temple | Ezek 40–48 | A priestly office by descent |
+| A priestly office in a future temple | Ezek 40–48; Num 25:10–13; Jer 33:17–22 | A priestly office by descent |
 | Past privileges | Rom 3:1–2; 9:4–5 | Not an entitlement among the heirs. Their purpose was to bring the Messiah (Rom 9:5), and Paul counts his descent as loss (Phil 3:7–8). |
 | Any of these, defended by "you are reinterpreting" | The common hermeneutic | Inspired practice contradicts their hermeneutic; Their rule makes man the arbiter of meaning |
 
@@ -151,7 +151,11 @@ So a corporate title by descent needs a text of its own. "Israel" alone does not
 
 **The answer.** "Not all X are Y" means some X are not Y. It says nothing about whether every Y is an X. The containment is an added premise. Paul's criterion is promise, not descent (9:8), and he illustrates it with Isaac, who is not from Jacob (9:7–9). Paul does not call Isaac "Israel," so that the counted seed and the Israel of 9:6 are one group is an inference from the parallel between 9:6 and 9:7–8. Paul then applies Hosea's "not my people" and "sons of the living God" to those called from the Gentiles as well as the Jews (9:24–26). Who is counted is the subject of the seed argument (Gal 3:28–29).
 
-**Applied to Jer 31:35–37 and Ezek 37:21–28.** These are the texts my opponent will cite for national continuance and restoration. Jer 31:36 guarantees that the offspring of Israel will not cease from being a nation before God. Ezek 37 restores Israel as one nation under David. In both, the question is the same: which Israel? Each text they bring for a corporate title by descent raises it again. Jer 31:35–37 is God's guarantee that his word to Israel stands, and Rom 9:6 is Paul's defense that the word of God has not failed. They must show that the Israel of Jer 31 is the Israel of the flesh, which Paul says is not the Israel of that word. In Ezekiel's own vision, sojourners become native-born and inherit within the tribes (47:22–23), so restored Israel is not defined by descent there either.
+**Applied to Jer 31:35–37 and Ezek 37:21–28.** These are the texts my opponent will cite for national continuance and restoration. Jer 31:36 guarantees that the offspring of Israel will not cease from being a nation before God. Ezek 37 restores Israel as one nation under David. In both, the question is the same: which Israel? Each text they bring for a corporate title by descent raises it again. Jer 31:35–37 is God's guarantee that his word to Israel stands, and Rom 9:6 is Paul's defense that the word of God has not failed. They must show that the Israel of Jer 31 is the Israel of the flesh, which Paul says is not the Israel of that word. In Ezekiel's own vision, sojourners become native-born and inherit within the tribes (47:22–23), so restored Israel is not defined by descent there either. Ezekiel also says who enters the land. God brings the rebels out of exile, "but they shall not enter the land of Israel" (20:38). Then "all the house of Israel, all of them, shall serve me in the land" (20:40). So Ezekiel counts "all the house of Israel" after the rebels are excluded.
+
+**Their reply.** Ezekiel names the houses God reunites: Judah and Joseph (Ezek 37:16–19). God promises to gather the people he drove out and bring them back to this place, with an everlasting covenant (Jer 32:37–40). Jesus speaks of the twelve tribes "at the renewal of all things" (Matt 19:28). So the promise has a definite corporate recipient, the reunited nation, even if Gentiles inherit fully within it.
+
+**The answer.** The houses are reunited under one king: "My servant David shall be king over them; and they shall all have one shepherd" (Ezek 37:24). That king is Jesus. Paul names him as David's offspring (Acts 13:23), and he is the one seed of Gal 3:16. So the houses are reunited under the one through whom the Gentiles also inherit (Gal 3:29; Eph 3:6). Naming the houses identifies whose division Christ heals. It gives no one in the restored people an entitlement by descent, and the restored people is the one Ezekiel defines, without the rebels (20:38).
 
 ### Argument: the seed is Christ
 
@@ -163,7 +167,7 @@ The heir is named before Jacob exists. Jacob is an heir because he is counted in
 
 **The answer.** Correct: the negation alone does not exclude a collective in Christ. The question is what entitlement descent supplies in addition to belonging to Christ, and where Scripture establishes it.
 
-Paul answers that question in the verse before the membership rule. In the matter of sonship and heirship (3:26, 29), there is neither Jew nor Greek, for all are one in Christ Jesus (3:28). Walvoord writes that "the promise of the land is not given to Gentiles." That is a distinction between Jew and Greek in what the heirs inherit, which is the distinction 3:28 denies.
+Paul answers that question in the verse before the membership rule. In the matter of sonship and heirship (3:26, 29), there is neither Jew nor Greek, for all are one in Christ Jesus (3:28). Walvoord writes that "the promise of the land is not given to Gentiles." That is a distinction between Jew and Greek in what the heirs inherit, which is the distinction 3:28 denies. Paul says the opposite of Walvoord in Ephesians: "the Gentiles have become fellow heirs, members of the same body, and sharers in the promise in Christ Jesus through the gospel" (Eph 3:6).
 
 **The precise dispute.** Does Gal 3:28 exclude an ethnically restricted part of the Abrahamic inheritance, or only ethnic restrictions on becoming an heir? The heirs of 3:29 are heirs "according to promise," and the promise Paul quotes in 3:16 is the land formula (see the number-of-the-seed argument). So the inheritance in view includes the land, and an ethnic restriction on part of it is a distinction among the heirs.
 
@@ -298,11 +302,15 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 ### Argument: a priestly office by descent
 
-**The argument.** In Ezek 44:15 the Zadokite priests are chosen because they "kept the charge of my sanctuary when the people of Israel went astray from me." The text names their descent, but the reason it gives for choosing them over the other Levites, who share that descent, is faithfulness. Hebrews says Christ became a priest "not through a legal requirement concerning physical descent, but through the power of an indestructible life" (Heb 7:16). It also says, "Where there is forgiveness of these, there is no longer any offering for sin" (Heb 10:18). A priestly office held by descent, with sin offerings (Ezek 43:19–25; 44:27), conflicts with both texts.
+**The argument.** Ezekiel's temple vision gives the descendants of Zadok the altar service (Ezek 43:19; 44:15) and a sacred allotment (48:10–12). Hebrews says Christ became a priest "not through a legal requirement concerning physical descent, but through the power of an indestructible life" (Heb 7:16). It also says, "Where there is forgiveness of these, there is no longer any offering for sin" (Heb 10:18). A priestly office held by descent, with sin offerings (Ezek 43:19–25; 44:27), conflicts with both texts.
 
 **Their reply.** Christ's high priesthood is permanent, and the Zadokite ministry is a subordinate, ceremonial service in a future temple (Whitcomb).
 
 **The answer.** Naming two kinds of priestly service does not establish that Hebrews permits the second. My opponent must show from Hebrews that a priesthood by physical descent, offering for sin, continues after Christ. Hebrews 7:16 excludes physical descent as the ground of the priesthood that now stands.
+
+**Their reply.** God gave Phinehas "a covenant of perpetual priesthood" for him "and for his descendants after him, because he was zealous for his God" (Num 25:13). Zadok descends from Phinehas (1 Chr 6:50–53). Jeremiah sets the priests beside the covenant with David: "the levitical priests shall never lack a man in my presence to offer burnt offerings" (Jer 33:18). So faithfulness can be the reason God grants an office to a lineage, and the grant is perpetual.
+
+**The answer.** The grant is real, and Hebrews states its limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). Numbers 25 establishes the historical grant. My opponent must show from Scripture that the hereditary office continues after Christ.
 
 ### Argument: their rule makes man the arbiter of meaning
 
@@ -330,7 +338,7 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 
 **Neither descent nor the sign determines standing.** Ishmael had both and was excluded (Gen 17:19–26). Jer 9:25–26 lists Edom and Judah among those circumcised merely in the flesh. Abraham was counted righteous before circumcision, and the sign sealed what he already had (Rom 4:10–11).
 
-**Ezek 47 makes ancestry unnecessary for land inheritance, in their own text.** Sojourners who live among Israel receive an inheritance as native-born, in the tribe where they live (Ezek 47:21–23). Under Moses, land passed by tribe and clan (Num 26:52–56). The tribal organization remains, but membership in a tribe for inheritance comes by residence, not ancestry. What remains is the label "sojourner," which records origin only. Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
+**Ezek 47 makes ancestry unnecessary for land inheritance, in their own text.** Sojourners who live among Israel receive an inheritance as native-born, in the tribe where they live (Ezek 47:21–23). The land they inherit is the land sworn to the fathers: "I swore to give it to your ancestors, and this land shall fall to you as your inheritance" (47:14). Under Moses, land passed by tribe and clan (Num 26:52–56). The tribal organization remains, but membership in a tribe for inheritance comes by residence, not ancestry. What remains is the label "sojourner," which records origin only. Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
 
 **Rom 11:26–29 gives them no land.**
 
