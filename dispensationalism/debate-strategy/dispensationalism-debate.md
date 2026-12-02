@@ -62,7 +62,7 @@ With the equation, none of the variables matter. The promises were made to Chris
 
 Under the law, descent did real work. The land was allotted by tribe and clan (Num 26:52–56), and the priesthood passed through Aaron's line. Paul says the law was added "until the offspring would come to whom the promise had been made" (Gal 3:19), and the Messiah had to come from David "according to the flesh" (Rom 1:3; 9:5). Abraham's heirs, though, were never counted by descent: "it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants" (Rom 9:8). The heirs are those who belong to Christ (Gal 3:29), and Paul counts his own descent from Israel as loss (Phil 3:5–8).
 
-Dispensationalism puts flesh in two places where flesh does not belong. It puts flesh in its doctrine so that descent from Jacob keeps a covenantal value among Christ's heirs. In its method, a reconstruction of the original meaning, made by natural human judgment, is given authority to exclude what a later inspired author says. God's meaning is protected from contradiction. Our reconstruction of that meaning is not protected from correction.
+Dispensationalism puts flesh in two places where flesh does not belong. It puts flesh in its doctrine: descent from Jacob keeps a covenantal value among Christ's heirs. It puts flesh in its method: a reconstruction of the original meaning, made by natural human judgment, is given authority to exclude what a later inspired author says. Later Scripture never contradicts what God meant. It can correct what an interpreter thinks God meant. Their rule treats the interpreter's reading as God's meaning, so later Scripture is not allowed to correct it.
 
 ### Definition of Israel
 
@@ -346,54 +346,3 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 - *Their reply:* Gal 4:27 is an analogy, not an identification. *The answer:* Paul writes "it is written" and then states an identity: "you … are children of the promise." Reclassifying that as analogy is the move described under inspired practice.
 
 **Phil 3 counts descent as loss.** "We are the circumcision," who put no confidence in the flesh (3:3). Paul lists ἐκ γένους Ἰσραήλ among his credentials (3:5) and counts it loss for Christ (3:7–8). His goal is the resurrection (3:11), and our citizenship is in heaven, awaiting the transformation of our bodies (3:20–21). This counts descent as no ground of righteousness. Excluding a national role among the redeemed needs the texts of the seed and resurrection arguments.
-
-### Cautions
-
-Each of these claims was tried and failed, or invites a reply that wins.
-
-- **Do not try to show a cancelled commitment.** Nothing is cancelled. The burden is on them to establish, from the whole corpus, that the entitlement by descent was promised.
-- **Do not say "if the singular was not in the passage, Paul reinterprets."** That grants their framing. Their local reading has not been established as the passage's meaning.
-- **Do not say זֶרַע can be singular or plural in the offspring passages.** It is grammatically singular there; the plural occurs only in the agricultural sense (1 Sam 8:15). Say its reference can be one or many.
-- **Do not reduce Collins's case to the pronoun.** He also argues from Gal 3:8, the dative, and Ps 72:17.
-- **Do not say a number-neutral word has no fixed meaning in the land promises.** Local context there points to a collective. Paul keeps the collective and places it in the one.
-- **Do not rest an argument on Gen 22:17 ("his enemies") alone.** Alexander and Collins argue that singular pronouns with זֶרַע mark an individual. Their case is published and contested, and the LXX drops the pronoun. Use it as support, not as the load.
-- **Do not call Gal 3:16 a verbatim quotation of Gen 15:18.** The LXX of 15:18 lacks καί. Gen 15:18 is the ratification Paul argues from. Gen 13:15 and 17:8 supply the exact wording.
-- **Do not use the absence of διαθήκη to exclude Gen 22.** An oath can confirm a covenant (Heb 6:13–17).
-- **Do not say the negation in Gal 3:16 excludes every collective.** Gal 3:29 has many heirs. The negation excludes a many that holds the promises apart from the one; Gal 3:28 excludes descent as a distinction among the heirs.
-- **Do not use Esau as someone from Jacob's line.** Esau is Jacob's brother. For someone from Jacob not counted, use Paul's unbelieving kinsmen (Rom 9:3; 11:7).
-- **Do not say Paul calls Isaac "Israel."** He calls him the counted seed.
-- **Do not argue Gal 6:16 from the grammar.** The last καί can be copulative or explicative, and the copulative is more common. Argue from Paul's use of Isaiah 54 (Gal 4:27–28).
-- **Do not let "national" stand as an answer to "which Israel?"** A nation is a corporate body, and both Israels are corporate.
-- **Do not say Rom 9 alone proves no corporate promise remains.** It removes descent as the definition of the Israel of the word. A corporate title by descent then needs its own text, and the burden is theirs.
-- **Do not treat the election and the hardened as permanently separate groups.** The hardened can be grafted in again (Rom 11:23).
-- **Do not say Scripture records Esau's circumcision.** It follows from Gen 17:12 but is not narrated. Use Jer 9:25–26 for Edom.
-- **Do not make the covenant sign the mechanism of inclusion.** Exod 12:48 and Gen 17:12–13 show membership in the household, not heirship. Ishmael bore the sign and was excluded.
-- **Do not rest the heart criterion on Ezek 47 alone.** Ezek 47 states residence and family. The heart comes from Ezek 44:9 with 36:26, and the insufficiency of the flesh from Ishmael and Jer 9:25–26.
-- **Do not say Ezek 47 abolishes the tribes.** The sojourners inherit within named tribes.
-- **Do not say ὧν is repeated before each item in Rom 9:4.** One ὧν governs the list. The argument is from 9:8, not from the grammar of ὧν.
-- **Do not say the promises were addressed only to the patriarchs.** Exod 6:6–8 speaks the land promise to the nation.
-- **Do not say no one receives anything promised before Abraham.** Heb 11:33 has believers obtaining promises in history. The claim is about the promise of 11:39.
-- **Do not say Israel's earlier tenure was unrelated to the promise.** It was held on the conditions of Moses and does not exhaust the promise to Abraham personally.
-- **Do not cite Beale's conclusion without his argument.** Absence of untimely death is not, by itself, absence of death.
-- **Do not demand a textual reason for reading Ezek 37's graves figuratively.** Ezek 37:11 supplies one.
-- **Do not call the two senses of Israel incompatible as sets.** They share members. They are incompatible as definitions of the Israel of the word of God.
-- **Do not argue that authorial intent is unknowable.** That proves too much, since every reader infers intent from text, including readers of Paul. Argue that the reconstruction imposes a limit the later inspired text does not.
-- **Do not say God fixed the meaning of "seed" after the fact.** That hands them the reinterpretation charge. Say their local reading is not the established meaning, and Paul reads the promise consistently with the whole.
-- **Do not stop at "their rule is not stated in Scripture."** Follow it with the hermeneutic Scripture does state: understanding is given by the Spirit (Luke 24:45; 2 Cor 3:16–17; 1 Cor 2:14), and inspired practice shows it.
-- **Do not argue from what God should have said.** Claims like "if X were true, Hebrews would say so" are arguments from silence and presume to know what the text ought to contain.
-- **Phil 3:15 can be quoted back.** It says correction comes from God. It does not say which side is mature.
-
-### Durability
-
-The arguments most likely to survive a later, stronger reviewer are the ones whose load rests on textual fact. Claims of textual fact can be checked against the fixed text. Claims of inference stay open.
-
-| Argument | Rests on textual fact | Most exposed inference |
-| --- | --- | --- |
-| Which Israel? | Rom 9:3–4, 6, 8: some from Jacob are not Israel; the children of the flesh are not counted | That Rom 9:6 governs "Israel" in Jer 31 and Ezek 37 |
-| The seed is Christ | Gal 3:16 says "not to seeds, as of many"; Gal 3:28–29 | That 3:28 excludes an ethnically restricted part of the inheritance, not only ethnic restrictions on becoming an heir |
-| Inspired practice | Luke 24:27, 45; 2 Cor 3:16–17; Gal 3:16; Rom 9:7–13 | Shares the Gal 3:16 premise with the seed argument, so it is not independent of it |
-| The number of the seed | זֶרַע is a collective singular; Gal 3:16 matches the land formula in Gen 13:15 and 17:8; Gal 3:18 argues about the inheritance (κληρονομία) | Which Genesis promise Paul quotes, and how his identification of the seed governs its collective heirs |
-| Resurrection or change | Acts 7:5; Heb 11:9–10, 13, 39–40; Matt 8:11–12; Matt 25:34, 46; 1 Cor 15:50 | That inheriting the kingdom in Matt 25:34 is the inheritance for which Paul requires transformation |
-| Man the arbiter | 1 Pet 1:10–12; Dan 12:8–9; John 11:49–52; Gal 3:16 | That the reconstruction imposes a limit Gal 3:16 does not |
-
-Textual facts are fixed only for a fixed corpus. Every verdict holds for a given version of corpus.md and criteria.md. A newly accepted text means a new corpus version, and every verdict is reopened against it. A new text cannot change what the existing texts say. It can change the reading built on them.
