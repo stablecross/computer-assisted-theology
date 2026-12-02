@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 2
+Version 3
 
 ## Introduction
 
