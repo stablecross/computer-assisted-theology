@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 4
+Version 5
 
 ## Introduction
 
@@ -310,7 +310,14 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **Their reply.** God gave Phinehas "a covenant of perpetual priesthood" for him "and for his descendants after him, because he was zealous for his God" (Num 25:13). Zadok descends from Phinehas (1 Chr 6:50–53). Jeremiah sets the priests beside the covenant with David: "the levitical priests shall never lack a man in my presence to offer burnt offerings" (Jer 33:18). So faithfulness can be the reason God grants an office to a lineage, and the grant is perpetual.
 
-**The answer.** The grant is real, and Hebrews states its limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). Numbers 25 establishes the historical grant. My opponent must show from Scripture that the hereditary office continues after Christ.
+**The answer.** The grant is real, and Hebrews states its limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). My opponent will cite Ezekiel itself, where the prince provides sin offerings "to make atonement for the house of Israel" (Ezek 45:17). Read as a program after Christ, Ezekiel conflicts with Hebrews. Hebrews says what the earthly sanctuary was: "a sketch and shadow of the heavenly one" (8:5). His rule reads Ezekiel first and makes Hebrews conform, which is the move the inspired-practice argument answers.
+
+**Their reply.** Ezekiel's priests are mortal. They marry (Ezek 44:22) and bury their dead (44:25). They serve in the millennial kingdom, which is not the eternal kingdom of 1 Cor 15:50.
+
+**The answer.** Ezekiel does not place his temple in a thousand-year kingdom. He calls it forever: "This is the place of my throne and the place for the soles of my feet, where I will reside among the people of Israel forever" (Ezek 43:7). "I will … set my sanctuary among them forevermore" (37:26). The eternal city has no temple: "I saw no temple in the city, for its temple is the Lord God the Almighty and the Lamb" (Rev 21:22). So my opponent has two choices.
+
+- If "forever" (עוֹלָם) in Ezekiel means for an age, the same word cannot be pressed in the land promise: "I will give to you and to your offspring forever" (Gen 13:15).
+- If the temple and its priesthood continue into the eternal kingdom, mortal men serve in the kingdom that flesh and blood cannot inherit (1 Cor 15:50), in the city that has no temple.
 
 ### Argument: their rule makes man the arbiter of meaning
 
