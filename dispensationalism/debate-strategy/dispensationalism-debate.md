@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 5
+Version 6
 
 ## Introduction
 
@@ -168,6 +168,10 @@ The heir is named before Jacob exists. Jacob is an heir because he is counted in
 **The answer.** Correct: the negation alone does not exclude a collective in Christ. The question is what entitlement descent supplies in addition to belonging to Christ, and where Scripture establishes it.
 
 Paul answers that question in the verse before the membership rule. In the matter of sonship and heirship (3:26, 29), there is neither Jew nor Greek, for all are one in Christ Jesus (3:28). Walvoord writes that "the promise of the land is not given to Gentiles." That is a distinction between Jew and Greek in what the heirs inherit, which is the distinction 3:28 denies. Paul says the opposite of Walvoord in Ephesians: "the Gentiles have become fellow heirs, members of the same body, and sharers in the promise in Christ Jesus through the gospel" (Eph 3:6).
+
+**Their reply.** "The promise" in Galatians 3 is the Spirit: "so that we might receive the promise of the Spirit through faith" (Gal 3:14). The heirs of 3:29 inherit the Spirit, and the land stays outside what 3:28 equalizes.
+
+**The answer.** The promise of the Spirit is the promise of the new covenant, and there is no entry into the land without it. "I will put my spirit within you, and make you follow my statutes and be careful to observe my ordinances. Then you shall live in the land that I gave to your ancestors" (Ezek 36:27–28). "I will put my spirit within you, and you shall live, and I will place you on your own soil" (37:14). The Spirit and the land are not alternatives. Those who receive the promise of the Spirit (Gal 3:14) are the people Ezekiel brings into the land.
 
 **The precise dispute.** Does Gal 3:28 exclude an ethnically restricted part of the Abrahamic inheritance, or only ethnic restrictions on becoming an heir? The heirs of 3:29 are heirs "according to promise," and the promise Paul quotes in 3:16 is the land formula (see the number-of-the-seed argument). So the inheritance in view includes the land, and an ethnic restriction on part of it is a distinction among the heirs.
 
