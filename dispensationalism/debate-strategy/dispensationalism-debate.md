@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 6
+Version 7
 
 ## Introduction
 
@@ -349,7 +349,9 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 
 **Neither descent nor the sign determines standing.** Ishmael had both and was excluded (Gen 17:19–26). Jer 9:25–26 lists Edom and Judah among those circumcised merely in the flesh. Abraham was counted righteous before circumcision, and the sign sealed what he already had (Rom 4:10–11).
 
-**Ezek 47 makes ancestry unnecessary for land inheritance, in their own text.** Sojourners who live among Israel receive an inheritance as native-born, in the tribe where they live (Ezek 47:21–23). The land they inherit is the land sworn to the fathers: "I swore to give it to your ancestors, and this land shall fall to you as your inheritance" (47:14). Under Moses, land passed by tribe and clan (Num 26:52–56). The tribal organization remains, but membership in a tribe for inheritance comes by residence, not ancestry. What remains is the label "sojourner," which records origin only. Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
+**Ezek 47 changes the law of the land.** Under Moses, the land passed by tribe and clan (Num 26:52–56), and "no inheritance of the Israelites shall be transferred from one tribe to another" (Num 36:7). The sojourner had protection but no inheritance. The law lists him with the Levite, who has "no allotment or inheritance with you," and with the orphan and the widow (Deut 14:29). Ezekiel reverses that. The land is allotted "for yourselves and for the aliens who reside among you and have begotten children among you. They shall be to you as citizens of Israel; with you they shall be allotted an inheritance among the tribes of Israel" (Ezek 47:22). The Hebrew is native-born (כְּאֶזְרָח). The land they inherit is the land sworn to the fathers: "I swore to give it to your ancestors, and this land shall fall to you as your inheritance" (47:14). The tribes remain, but the sojourner's tribe is fixed by where he lives: "In whatever tribe aliens reside, there you shall assign them their inheritance" (47:23). What remains of his origin is the label "sojourner." Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
+
+This is a change in the law of inheritance, in the vision dispensationalists read as the program of a future age. If Ezekiel 40–48 is that program, its law of the land removes descent as the gate to the land.
 
 **Rom 11:26–29 gives them no land.**
 
