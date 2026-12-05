@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 7
+Version 8
 
 ## Introduction
 
@@ -96,7 +96,7 @@ More importantly, the Dispensationalist must define the timing of when the inher
 4. **The number of the seed.** זֶרַע is number-neutral. Paul fixes it as one, and the many as those in the one (Gal 3:16, 29). He does so with the wording of the land promise (Gen 13:15; 17:8). The Davidic promise already uses the word of one person, and Paul names him (2 Sam 7:12–13; Acts 13:23).
 5. **The land is entered only by resurrection or change.** Abraham has not received the promise (Acts 7:5; Heb 11:39–40). Flesh and blood cannot inherit the kingdom (1 Cor 15:50). Yet dispensationalists have mortal sheep inherit it (Matt 25:34).
 6. **A role among the nations.** Peter gives the church the titles and the role God gave the nation at Sinai (Exod 19:6; 1 Pet 2:9). Paul and Barnabas take the servant's commission as their own (Acts 13:47). A second role, held by descent, needs its own text.
-7. **A priestly office by descent.** Christ is a priest "not through a legal requirement concerning physical descent" (Heb 7:16), and there is "no longer any offering for sin" (Heb 10:18). A priesthood by descent that offers for sin conflicts with both texts.
+7. **A change of law.** Ezekiel removes descent as the gate to the land (Ezek 47:22–23) and narrows the priesthood by faithfulness (44:10–15). Hebrews completes the change in a faithful priest from Judah, "not through a legal requirement concerning physical descent" (Heb 7:14, 16), with "no longer any offering for sin" (10:18).
 8. **Their rule makes man the arbiter of meaning.** "Original authorial intent" is the modern interpreter's reconstruction. That reconstruction cannot limit what the Author said through Paul.
 
 ### Opening moves
@@ -117,11 +117,11 @@ The rule permits later revelation to clarify timing, means, and stages of fulfil
 
 | If my opponent's entitlement is… | His likely warrant | The arguments that answer it |
 | --- | --- | --- |
-| Title to the land, held by the nation by descent (Walvoord) | Gen 13:15; 17:8; Rom 11:29 | Which Israel?; The seed is Christ |
+| Title to the land, held by the nation by descent (Walvoord) | Gen 13:15; 17:8; Rom 11:29 | Which Israel?; The seed is Christ; A change of law |
 | Possession of the land by a restored, believing nation in mortal bodies, in the millennium | Ezek 37; Jer 31; Isa 65:20; Matt 25:31–46 | The land is entered only by resurrection or change; Which Israel? (Jer 31 and Ezek 37) |
 | A corporate future or national continuance (Bock) | Jer 31:35–37; Jer 32:37–40; Ezek 37:16–24; Matt 19:28; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land. Rom 11:28 is their strongest text, and the answer to it is partial (Supporting points). |
 | A role or priority among the nations | Isa 2:2–4; Zech 8:20–23 | A role among the nations |
-| A priestly office in a future temple | Ezek 40–48; Num 25:10–13; Jer 33:17–22 | A priestly office by descent |
+| A priestly office in a future temple | Ezek 40–48; Num 25:10–13; Jer 33:17–22 | A change of law |
 | Past privileges | Rom 3:1–2; 9:4–5 | Not an entitlement among the heirs. Their purpose was to bring the Messiah (Rom 9:5), and Paul counts his descent as loss (Phil 3:7–8). |
 | Any of these, defended by "you are reinterpreting" | The common hermeneutic | Inspired practice contradicts their hermeneutic; Their rule makes man the arbiter of meaning |
 
@@ -304,9 +304,27 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **The answer.** Then my opponent must name the role and the text that assigns it to descent after Christ. The role the prophets describe is declaring God's ways to the nations (Isa 2:3; Zech 8:23). Peter and Paul assign that role to those in Christ. A second role, held by descent, needs its own text.
 
-### Argument: a priestly office by descent
+### Argument: a change of law
 
-**The argument.** Ezekiel's temple vision gives the descendants of Zadok the altar service (Ezek 43:19; 44:15) and a sacred allotment (48:10–12). Hebrews says Christ became a priest "not through a legal requirement concerning physical descent, but through the power of an indestructible life" (Heb 7:16). It also says, "Where there is forgiveness of these, there is no longer any offering for sin" (Heb 10:18). A priestly office held by descent, with sin offerings (Ezek 43:19–25; 44:27), conflicts with both texts.
+**The argument.** "When there is a change in the priesthood, there is necessarily a change in the law as well" (Heb 7:12). The law of Moses fixed both the land and the priesthood by descent. Ezekiel's vision, which dispensationalists read as the program of a future age, changes both. It removes descent as the gate to the land, and it narrows the priesthood within descent by faithfulness. Hebrews completes the change in Christ.
+
+#### Land inheritance
+
+**Under Moses.** The land passed by tribe and clan (Num 26:52–56), and "no inheritance of the Israelites shall be transferred from one tribe to another" (Num 36:7). The sojourner had protection but no inheritance. The law lists him with the Levite, who has "no allotment or inheritance with you," and with the orphan and the widow (Deut 14:29).
+
+**In Ezekiel.** Ezekiel reverses that. The land is allotted "for yourselves and for the aliens who reside among you and have begotten children among you. They shall be to you as citizens of Israel; with you they shall be allotted an inheritance among the tribes of Israel" (Ezek 47:22). The Hebrew is native-born (כְּאֶזְרָח). The land they inherit is the land sworn to the fathers: "I swore to give it to your ancestors, and this land shall fall to you as your inheritance" (47:14). The tribes remain, but the sojourner's tribe is fixed by where he lives: "In whatever tribe aliens reside, there you shall assign them their inheritance" (47:23). What remains of his origin is the label "sojourner." Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
+
+If Ezekiel 40–48 is the program of a future age, its law of the land removes descent as the gate to the land.
+
+#### Priestly office
+
+**Under Moses.** The altar belonged to Aaron's descendants: "You shall make a register of Aaron and his descendants; it is they who shall attend to the priesthood, and any outsider who comes near shall be put to death" (Num 3:10). The other Levites assisted them (Num 18:1–7).
+
+**Narrowed by faithfulness.** Within Aaron's line, God narrowed the priesthood by faithfulness. Nadab and Abihu offered unholy fire and died (Lev 10:1–2). Phinehas received "a covenant of perpetual priesthood … because he was zealous for his God" (Num 25:13). Eli's family had been promised that it would serve before God forever, but "those who honor me I will honor, and those who despise me shall be treated with contempt" (1 Sam 2:30). Solomon banished Abiathar, of Eli's house, and "put the priest Zadok in the place of Abiathar" (1 Kgs 2:27, 35).
+
+**In Ezekiel.** The altar belongs to the descendants of Zadok, "who alone among the descendants of Levi may come near to the LORD to minister to him" (Ezek 40:46). The other Levites went "astray from me after their idols" (44:10). They keep the temple and slaughter the people's sacrifices (44:11, 14), but "they shall not come near to me, to serve me as priest" (44:13). The Zadokites serve because they "kept the charge of my sanctuary when the people of Israel went astray from me" (44:15; 48:11). Ezekiel's priesthood is defined by descent and faithfulness together.
+
+**In Christ.** The narrowing ends in one priest. "It is evident that our Lord was descended from Judah, and in connection with that tribe Moses said nothing about priests" (Heb 7:14). He became a priest "not through a legal requirement concerning physical descent, but through the power of an indestructible life" (7:16). God appointed him: "You are a priest forever, according to the order of Melchizedek" (5:5–6). After removing Eli's house, God said, "I will raise up for myself a faithful priest" (1 Sam 2:35). Hebrews calls Jesus "a merciful and faithful high priest" (Heb 2:17), "faithful to the one who appointed him" (3:2). And "where there is forgiveness of these, there is no longer any offering for sin" (10:18). So a priestly office held by descent, with sin offerings (Ezek 43:19–25; 44:27), conflicts with Hebrews. Those who belong to Christ are "a royal priesthood" (1 Pet 2:9).
 
 **Their reply.** Christ's high priesthood is permanent, and the Zadokite ministry is a subordinate, ceremonial service in a future temple (Whitcomb).
 
@@ -314,7 +332,7 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **Their reply.** God gave Phinehas "a covenant of perpetual priesthood" for him "and for his descendants after him, because he was zealous for his God" (Num 25:13). Zadok descends from Phinehas (1 Chr 6:50–53). Jeremiah sets the priests beside the covenant with David: "the levitical priests shall never lack a man in my presence to offer burnt offerings" (Jer 33:18). So faithfulness can be the reason God grants an office to a lineage, and the grant is perpetual.
 
-**The answer.** The grant is real, and Hebrews states its limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). My opponent will cite Ezekiel itself, where the prince provides sin offerings "to make atonement for the house of Israel" (Ezek 45:17). Read as a program after Christ, Ezekiel conflicts with Hebrews. Hebrews says what the earthly sanctuary was: "a sketch and shadow of the heavenly one" (8:5). His rule reads Ezekiel first and makes Hebrews conform, which is the move the inspired-practice argument answers.
+**The answer.** The grant is real, and the priesthood's own history shows how it was held. Eli's family was promised service "forever" and lost it for unfaithfulness (1 Sam 2:30). Hebrews states the limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). My opponent will cite Ezekiel itself, where the prince provides sin offerings "to make atonement for the house of Israel" (Ezek 45:17). Read as a program after Christ, Ezekiel conflicts with Hebrews. Hebrews says what the earthly sanctuary was: "a sketch and shadow of the heavenly one" (8:5). His rule reads Ezekiel first and makes Hebrews conform, which is the move the inspired-practice argument answers.
 
 **Their reply.** Ezekiel's priests are mortal. They marry (Ezek 44:22) and bury their dead (44:25). They serve in the millennial kingdom, which is not the eternal kingdom of 1 Cor 15:50.
 
@@ -348,10 +366,6 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 **"Descendants of Jacob" does not cover every named recipient.** The land promise is spoken to Abraham (Gen 13:15; 17:8) and to Isaac (Gen 26:3). When it passes to Jacob, it is the land given to Abraham and Isaac (Gen 35:12). Isaac and Jacob are heirs with Abraham of the same promise (Heb 11:9). Later the promise is spoken to the nation as well (Exod 6:6–8). So "descendants of Jacob" cannot define every recipient, though it can name a later one.
 
 **Neither descent nor the sign determines standing.** Ishmael had both and was excluded (Gen 17:19–26). Jer 9:25–26 lists Edom and Judah among those circumcised merely in the flesh. Abraham was counted righteous before circumcision, and the sign sealed what he already had (Rom 4:10–11).
-
-**Ezek 47 changes the law of the land.** Under Moses, the land passed by tribe and clan (Num 26:52–56), and "no inheritance of the Israelites shall be transferred from one tribe to another" (Num 36:7). The sojourner had protection but no inheritance. The law lists him with the Levite, who has "no allotment or inheritance with you," and with the orphan and the widow (Deut 14:29). Ezekiel reverses that. The land is allotted "for yourselves and for the aliens who reside among you and have begotten children among you. They shall be to you as citizens of Israel; with you they shall be allotted an inheritance among the tribes of Israel" (Ezek 47:22). The Hebrew is native-born (כְּאֶזְרָח). The land they inherit is the land sworn to the fathers: "I swore to give it to your ancestors, and this land shall fall to you as your inheritance" (47:14). The tribes remain, but the sojourner's tribe is fixed by where he lives: "In whatever tribe aliens reside, there you shall assign them their inheritance" (47:23). What remains of his origin is the label "sojourner." Ezek 44:9 makes circumcision of heart and flesh the gate to the sanctuary.
-
-This is a change in the law of inheritance, in the vision dispensationalists read as the program of a future age. If Ezekiel 40–48 is that program, its law of the land removes descent as the gate to the land.
 
 **Rom 11:26–29 gives them no land.**
 
