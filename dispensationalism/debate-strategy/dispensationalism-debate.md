@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 8
+Version 9
 
 ## Introduction
 
@@ -75,7 +75,9 @@ There are, by some counts, eight different definitions of Israel:
 5. Judah itself, designated as Israel. (2 Chronicles 28:19)
 6. Israel defined by divine promise/election as opposed to mere physical descent. (Romans 9:6-8)
 7. The servant called Israel, who restores Israel. (Isaiah 49:3-6)
-8. The community of believers in Christ, including Jews and Gentiles. (Galatians 6:15-16).
+8. The community of believers in Christ, including Jews and Gentiles. (Galatians 6:15-16; Ephesians 2:12, 19).
+
+The grammar of "the Israel of God" in Gal 6:16 is disputed, and how readers resolve it tends to follow their theology. Ephesians 2 does not depend on that grammar. Gentiles who were "aliens from the commonwealth of Israel" (2:12) are now "citizens with the saints" (2:19).
 
 To Israel, the Dispensationalist attaches the adjective “national”, as the recipient of covenant promises. That gives sixteen possible recipients. So the Dispensationalist must specify which definition of Israel is used in each of their doctrinal positions.
 
@@ -119,7 +121,7 @@ The rule permits later revelation to clarify timing, means, and stages of fulfil
 | --- | --- | --- |
 | Title to the land, held by the nation by descent (Walvoord) | Gen 13:15; 17:8; Rom 11:29 | Which Israel?; The seed is Christ; A change of law |
 | Possession of the land by a restored, believing nation in mortal bodies, in the millennium | Ezek 37; Jer 31; Isa 65:20; Matt 25:31–46 | The land is entered only by resurrection or change; Which Israel? (Jer 31 and Ezek 37) |
-| A corporate future or national continuance (Bock) | Jer 31:35–37; Jer 32:37–40; Ezek 37:16–24; Matt 19:28; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land. Rom 11:28 is their strongest text, and the answer to it is partial (Supporting points). |
+| A corporate future or national continuance (Bock) | Jer 31:35–37; Jer 32:37–40; Ezek 37:16–24; Matt 19:28; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land (Supporting points). |
 | A role or priority among the nations | Isa 2:2–4; Zech 8:20–23 | A role among the nations |
 | A priestly office in a future temple | Ezek 40–48; Num 25:10–13; Jer 33:17–22 | A change of law |
 | Past privileges | Rom 3:1–2; 9:4–5 | Not an entitlement among the heirs. Their purpose was to bring the Messiah (Rom 9:5), and Paul counts his descent as loss (Phil 3:7–8). |
@@ -288,6 +290,8 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **The answer.** Naming two phases does not distinguish the inheritance conditions. They owe a text that does. Matt 25:46 sends the same sheep into eternal life, so the inheritance of 25:34 issues in the life Paul says requires transformation.
 
+On the progressive account, those believers are the church. Blaising writes, "Progressive dispensationalists see these 'saints' as part of the body of Christ" (*Three Views on the Millennium and Beyond*, 1999, p. 210, as quoted by George Zeller). So the people who hold the land after the tribulation are members of Christ's body, heirs under Gal 3:29, not a descent group.
+
 **Their reply on Isaiah.** Isa 65:20 has death in the coming kingdom. They read 65:17–25 as a new creation that unfolds in stages, so the passage covers both a millennium and the eternal state.
 
 **The answer.** The passage opens with new heavens and a new earth (65:17), the frame of Rev 21:1. Beale argues that 65:20 belongs to the eternal new creation on these grounds: the eternal new-creation context of 65:17–19 and 65:21–25; the use of Gen 3 in Isa 65; Isaiah's use of Isa 25:7–10, where death is swallowed up; Revelation's figurative use of Isaiah in Rev 21:1–22:4; and the irreversible character of the age to come. On that reading the hundred-year language is a figure for the absence of untimely death. Absence of untimely death is not, by itself, absence of death, so the case rests on the context and the figurative reading, not on 65:20 alone. The burden on the dispensationalist is to show from the text where the stages divide.
@@ -316,6 +320,10 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 If Ezekiel 40–48 is the program of a future age, its law of the land removes descent as the gate to the land.
 
+**Their reply.** Ezekiel still divides the land by tribe, and descent decides the division. "Joseph shall have two portions" (Ezek 47:13), the birthright Jacob gave to Ephraim and Manasseh (Gen 48:5; 1 Chr 5:1).
+
+**The answer.** The double portion decides how the land is divided, not who is entitled to inherit it. A Gentile who lives in Ephraim inherits in Ephraim, as native-born (47:22–23). The allotment is Joseph's. The right to inherit in it is not limited to Joseph's descendants. Nor does Scripture fix a single list of the tribes. Joshua gives Levi no land and Joseph two portions (Josh 14:3–4). Ezekiel gives land to Ephraim and Manasseh but names Joseph and Levi on the city gates (Ezek 48:4–5, 31–32). Moses blesses the tribes without Simeon (Deut 33). Revelation seals twelve tribes without Dan or Ephraim (Rev 7:5–8). God assigns the portions. Descent does not fix them.
+
 #### Priestly office
 
 **Under Moses.** The altar belonged to Aaron's descendants: "You shall make a register of Aaron and his descendants; it is they who shall attend to the priesthood, and any outsider who comes near shall be put to death" (Num 3:10). The other Levites assisted them (Num 18:1–7).
@@ -330,6 +338,10 @@ If Ezekiel 40–48 is the program of a future age, its law of the land removes d
 
 **The answer.** Naming two kinds of priestly service does not establish that Hebrews permits the second. My opponent must show from Hebrews that a priesthood by physical descent, offering for sin, continues after Christ. Hebrews 7:16 excludes physical descent as the ground of the priesthood that now stands.
 
+**Their reply.** After the cross, Paul sponsored men completing a vow and went into the temple to give notice of the offerings (Acts 21:23–26). The Nazirite rite included a sin offering (Num 6:14). So the apostles could treat sacrifice as consistent with Christ's finished work.
+
+**The answer.** James gives the reason. Jewish believers had been told that Paul taught Jews "to forsake Moses" (Acts 21:21), and the act was to show "that there is nothing in what they have been told about you" (21:24). Paul states the practice himself: "To the Jews I became as a Jew, in order to win Jews" (1 Cor 9:20). The temple was still standing, so the passage says nothing about a temple to be rebuilt. And the memorial of his death that Christ commanded is the bread and the cup (1 Cor 11:23–26).
+
 **Their reply.** God gave Phinehas "a covenant of perpetual priesthood" for him "and for his descendants after him, because he was zealous for his God" (Num 25:13). Zadok descends from Phinehas (1 Chr 6:50–53). Jeremiah sets the priests beside the covenant with David: "the levitical priests shall never lack a man in my presence to offer burnt offerings" (Jer 33:18). So faithfulness can be the reason God grants an office to a lineage, and the grant is perpetual.
 
 **The answer.** The grant is real, and the priesthood's own history shows how it was held. Eli's family was promised service "forever" and lost it for unfaithfulness (1 Sam 2:30). Hebrews states the limit. The regulations of that priesthood were "imposed until the time comes to set things right" (Heb 9:10). "When there is a change in the priesthood, there is necessarily a change in the law as well" (7:12). The priesthood that now stands is "not through a legal requirement concerning physical descent" (7:16), and there is "no longer any offering for sin" (10:18). A descendant of Zadok enters the kingdom the way a Gentile does: "if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:29). My opponent will cite Ezekiel itself, where the prince provides sin offerings "to make atonement for the house of Israel" (Ezek 45:17). Read as a program after Christ, Ezekiel conflicts with Hebrews. Hebrews says what the earthly sanctuary was: "a sketch and shadow of the heavenly one" (8:5). His rule reads Ezekiel first and makes Hebrews conform, which is the move the inspired-practice argument answers.
@@ -340,6 +352,8 @@ If Ezekiel 40–48 is the program of a future age, its law of the land removes d
 
 - If "forever" (עוֹלָם) in Ezekiel means for an age, the same word cannot be pressed in the land promise: "I will give to you and to your offspring forever" (Gen 13:15).
 - If the temple and its priesthood continue into the eternal kingdom, mortal men serve in the kingdom that flesh and blood cannot inherit (1 Cor 15:50), in the city that has no temple.
+
+Even on a premillennial reading, John names the priests of the thousand years: "Blessed and holy are those who share in the first resurrection. … They will be priests of God and of Christ, and they will reign with him a thousand years" (Rev 20:6). Those priests have been raised from the dead. They are not mortal Zadokites. The Lamb made them from "every tribe and language and people and nation" into "a kingdom and priests serving our God" (5:9–10).
 
 ### Argument: their rule makes man the arbiter of meaning
 
@@ -369,11 +383,13 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 
 **Rom 11:26–29 gives them no land.**
 
-- Election in 11:28 has to include the hardened for their reading. Paul's earlier uses all pick out some within physical Israel against the rest: 9:11 (κατ’ ἐκλογήν), 11:5 (κατ’ ἐκλογήν), and 11:7, where the election obtained it and the rest were hardened. The earlier uses weigh against their reading of 11:28. They do not settle it alone, since 11:28 contrasts enemies and beloved in one clause.
+- "As regards the gospel they are enemies of God for your sake; but as regards election they are beloved, for the sake of their ancestors" (11:28). Enemies and elect at once describes the elect who are not yet called, as Paul was: God "had set me apart before I was born" (Gal 1:15) while Paul persecuted the church. Paul's other uses of election also pick out some within physical Israel against the rest: 9:11 (κατ’ ἐκλογήν), 11:5 (κατ’ ἐκλογήν), and 11:7, where the elect obtained it and the rest were hardened. "The ancestors" are the patriarchs, and Abraham is "the father of all of us" (Rom 4:16). Even of the circumcised, he is the ancestor of those "who also follow the example of the faith" (4:12). The promises to the patriarchs are also the source of the Gentiles' mercy: Christ came "to confirm the promises given to the patriarchs, and in order that the Gentiles might glorify God for his mercy" (15:8–9). So 11:28 gives Israel's elect no ground of love that the elect Gentile lacks.
 - Read as ethnic Israel, "all Israel will be saved" (11:26) gives a future conversion of Jews, which many non-dispensationalists hold. The covenant Paul quotes (Isa 59:20–21; 27:9) ends in taking away their sins. It mentions no land or nationhood.
 - Calling in Rom 9 separates people inside the line (Jacob over Esau, 9:12) and includes people outside it (from the Gentiles, 9:24). They must show that calling in 11:29 means something different.
 
 **Isaiah already has two Israels.** The servant is named Israel (Isa 49:3), and his task is to bring Jacob back and restore Israel (49:5–6). The passage keeps a corporate Israel that the servant restores, and it names the servant Israel too. Matt 2:15 applies Hos 11:1, said of Israel, to Jesus.
+
+**Revelation builds Ezekiel's city with both sets of names.** Ezekiel names the city's gates for the tribes (Ezek 48:31–34). John keeps the tribal names on the gates: "on the gates are inscribed the names of the twelve tribes of the Israelites" (Rev 21:12). He adds the apostles: "the wall of the city has twelve foundations, and on them are the twelve names of the twelve apostles of the Lamb" (21:14). The tribes and the apostles are not two peoples. They are the gates and the foundations of one city.
 
 **Gal 6:16: Paul has already named the people of Isaiah 54.** "As for those who will follow this rule—peace be upon them, and mercy, and upon the Israel of God." The grammar does not decide whether the Israel of God is a second group. The last καί can be copulative ("and upon") or explicative ("that is, upon"), and the copulative is more common. The context decides it. "Peace" and "mercy" together come from Isa 54:10: "my steadfast love shall not depart from you, and my covenant of peace shall not be removed." That promise is made to the barren woman of 54:1. Paul has already quoted Isa 54:1 in Gal 4:27 and named her children: "Now you, my friends, are children of the promise, like Isaac" (4:28). So on Paul's own reading, the people to whom Isaiah 54 promises peace and mercy are the church. The verse just before the blessing also excludes a second group defined by the flesh: "For neither circumcision nor uncircumcision is anything; but a new creation is everything!" (6:15).
 
