@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 10
+Version 11
 
 ## Introduction
 
@@ -433,6 +433,12 @@ These texts justify reading earlier revelation by later revelation. Gal 3:16 ide
 **Isaiah already has two Israels.** The servant is named Israel (Isa 49:3), and his task is to bring Jacob back and restore Israel (49:5–6). The passage keeps a corporate Israel that the servant restores, and it names the servant Israel too. Matt 2:15 applies Hos 11:1, said of Israel, to Jesus.
 
 **Revelation builds Ezekiel's city with both sets of names.** Ezekiel names the city's gates for the tribes (Ezek 48:31–34). John keeps the tribal names on the gates: "on the gates are inscribed the names of the twelve tribes of the Israelites" (Rev 21:12). He adds the apostles: "the wall of the city has twelve foundations, and on them are the twelve names of the twelve apostles of the Lamb" (21:14). The tribes and the apostles are not two peoples. They are the gates and the foundations of one city. Neither set of names is held by descent. When Judas fell, the twelfth place among the apostles went to Matthias by lot (Acts 1:26). The names record how the people of God came to be. They give no one an entitlement.
+
+**The tribal names were God's assignment from the start.** Jacob adopted his grandsons: "Ephraim and Manasseh shall be mine, just as Reuben and Simeon are" (Gen 48:5). The lists then change. Joshua gives Levi no land and Joseph two portions (Josh 14:3–4). Ezekiel puts Dan first in the land (Ezek 48:1). Revelation seals twelve tribes without Dan or Ephraim, and with Levi (Rev 7:5–8). Descent tells a man which tribal name he would claim. It does not tell him whether that name is on God's list.
+
+**John keeps Ezekiel's gates and not his allotments.** Ezekiel 48 has two parts: the tribal portions (48:1–29) and the city with gates named for the tribes (48:30–35). John builds the city (Rev 21:12) and has no portions. The tribal names move from the land to the gates of the one city where all the heirs live.
+
+**The heirs bear God's name.** Christ says to the one who conquers, "I will write on you the name of my God, and the name of the city of my God, the new Jerusalem … and my own new name" (Rev 3:12). He gives "a new name that no one knows except the one who receives it" (2:17), and "his name will be on their foreheads" (22:4). Isaiah foretold it: "you shall be called by a new name that the mouth of the LORD will give" (Isa 62:2). To the eunuch, who has no descendants, God gives "a monument and a name better than sons and daughters … an everlasting name that shall not be cut off" (Isa 56:5). In Rev 7:4–8 the 144,000 are counted by tribe. In 14:1 they have "his name and his Father's name written on their foreheads." Dispensational writers such as Robert Thomas take them as the same group (*Revelation 8–22*, 1995, on 14:1). The tribal names are written on the gates. The people are named by God.
 
 **Gal 6:16: Paul has already named the people of Isaiah 54.** "As for those who will follow this rule—peace be upon them, and mercy, and upon the Israel of God." The grammar does not decide whether the Israel of God is a second group. The last καί can be copulative ("and upon") or explicative ("that is, upon"), and the copulative is more common. The context decides it. "Peace" and "mercy" together come from Isa 54:10: "my steadfast love shall not depart from you, and my covenant of peace shall not be removed." That promise is made to the barren woman of 54:1. Paul has already quoted Isa 54:1 in Gal 4:27 and named her children: "Now you, my friends, are children of the promise, like Isaac" (4:28). So on Paul's own reading, the people to whom Isaiah 54 promises peace and mercy are the church. The verse just before the blessing also excludes a second group defined by the flesh: "For neither circumcision nor uncircumcision is anything; but a new creation is everything!" (6:15).
 
