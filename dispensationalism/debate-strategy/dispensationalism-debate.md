@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 12
+Version 13
 
 ## Introduction
 
@@ -293,7 +293,7 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 - What they were given, they held under the law. Joshua gave the land "for an inheritance to Israel according to their tribal allotments" (Josh 11:23), and "their inheritance was by lot, as the LORD had commanded Moses" (14:2). Their tenure was held on the conditions of Lev 26 and Deut 28, and it was lost. The loss does not void the promise, because the law "which came four hundred thirty years later, does not annul a covenant previously ratified by God, so as to nullify the promise" (Gal 3:17). "For if the inheritance comes from the law, it no longer comes from the promise; but God granted it to Abraham through the promise" (Gal 3:18). That is the only way the promise to Abraham can still be fulfilled.
 - If they had the inheritance under the law, they had it before Abraham. But Abraham has not received it (Acts 7:5), and the faithful are not made perfect apart from us (Heb 11:39–40).
-- Hebrews puts the conquest itself among those who did not receive. "By faith the walls of Jericho fell" (Heb 11:30). "Yet all these … did not receive what was promised" (11:39).
+- Hebrews puts Israel under Sinai among those who did not receive. "All these" includes Moses (Heb 11:23–28), the people who crossed the Red Sea (11:29), the generation that took Jericho (11:30), the judges, David, Samuel, and the prophets (11:32). Those who lived in the land held it under the law. Hebrews says of all of them that they "did not receive what was promised" (11:39). The immediate context shows that what was promised includes the land: Abraham "stayed for a time in the land he had been promised, as in a foreign land" (11:9). He lived in the land and did not receive it. Occupancy is not reception.
 - Which Israel entered? Those who came out of Egypt "were unable to enter because of unbelief" (Heb 3:19). Rahab, a Canaanite, was spared "by faith" (11:31), and "her family has lived in Israel ever since" (Josh 6:25). Descent was not enough to enter the land, and it was not needed to belong to Israel.
 
 **Their reply.** The conquest was a historical realization of the Abrahamic inheritance, and the resurrection is its ultimate fulfillment. The corporate inheritance came before Abraham's personal possession. One inheritance does not require one simultaneous realization.
