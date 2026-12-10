@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 11
+Version 12
 
 ## Introduction
 
@@ -289,11 +289,20 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **Their reply.** "Thus the LORD gave to Israel all the land that he swore to their ancestors to give them; and having taken possession of it, they settled there" (Josh 21:43). "Not one of all the good promises that the LORD had made to the house of Israel had failed; all came to pass" (21:45). So Israel inherited the land before Abraham.
 
-**The answer.** Three things answer it.
+**The answer.** Four things answer it.
 
-- What they were given, they did not keep. Their tenure was held under the law, on the conditions of Lev 26 and Deut 28, and it was lost. The loss does not void the promise, because the law "which came four hundred thirty years later, does not annul a covenant previously ratified by God, so as to nullify the promise" (Gal 3:17). "For if the inheritance comes from the law, it no longer comes from the promise; but God granted it to Abraham through the promise" (Gal 3:18). That is the only way the promise to Abraham can still be fulfilled.
+- What they were given, they held under the law. Joshua gave the land "for an inheritance to Israel according to their tribal allotments" (Josh 11:23), and "their inheritance was by lot, as the LORD had commanded Moses" (14:2). Their tenure was held on the conditions of Lev 26 and Deut 28, and it was lost. The loss does not void the promise, because the law "which came four hundred thirty years later, does not annul a covenant previously ratified by God, so as to nullify the promise" (Gal 3:17). "For if the inheritance comes from the law, it no longer comes from the promise; but God granted it to Abraham through the promise" (Gal 3:18). That is the only way the promise to Abraham can still be fulfilled.
 - If they had the inheritance under the law, they had it before Abraham. But Abraham has not received it (Acts 7:5), and the faithful are not made perfect apart from us (Heb 11:39–40).
-- Hebrews addresses Joshua directly: "For if Joshua had given them rest, God would not speak later about another day" (Heb 4:8).
+- Hebrews puts the conquest itself among those who did not receive. "By faith the walls of Jericho fell" (Heb 11:30). "Yet all these … did not receive what was promised" (11:39).
+- Which Israel entered? Those who came out of Egypt "were unable to enter because of unbelief" (Heb 3:19). Rahab, a Canaanite, was spared "by faith" (11:31), and "her family has lived in Israel ever since" (Josh 6:25). Descent was not enough to enter the land, and it was not needed to belong to Israel.
+
+**Their reply.** The conquest was a historical realization of the Abrahamic inheritance, and the resurrection is its ultimate fulfillment. The corporate inheritance came before Abraham's personal possession. One inheritance does not require one simultaneous realization.
+
+**The answer.** The reply divides what Scripture makes one. It divides the corporate from the individual, the historical from the ultimate, and one inheritance into many. Scripture has one seed (Gal 3:16), "one body" (Eph 4:4), and one inheritance (Gal 3:18).
+
+In Christ the corporate and the individual are one: "just as the body is one and has many members, and all the members of the body, though many, are one body, so it is with Christ" (1 Cor 12:12). Paul joins heirship to that body: the Gentiles "have become fellow heirs, members of the same body, and sharers in the promise in Christ Jesus" (Eph 3:6). Hebrews says how God realizes the inheritance: the faithful "would not, apart from us, be made perfect" (Heb 11:40). That is what God has revealed, and a logical possibility set against it has no warrant. A realization received by one part of the body, while Abraham has "not even a foot's length" (Acts 7:5), is not the inheritance promised to the body.
+
+The promise was made to Abraham's offspring, "who is Christ" (Gal 3:16), and the law was added "until the offspring would come to whom the promise had been made" (3:19). Christ and his body cannot be separated: "the church, which is his body, the fullness of him who fills all in all" (Eph 1:23). The faithful before Christ belong to Christ, and that is why Hebrews has them wait for the rest of his body. A fulfillment received before the offspring came, and apart from the rest of his body, would be an inheritance outside Christ. There is no such inheritance.
 
 **Their reply.** The land and the heavenly city are two promises. Walvoord holds that the land concerns the future kingdom on earth and the city concerns eternity, and that Abraham believed both.
 
