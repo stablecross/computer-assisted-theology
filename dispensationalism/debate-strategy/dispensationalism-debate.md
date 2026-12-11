@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 15
+Version 16
 
 ## Introduction
 
@@ -300,7 +300,7 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 - Hebrews puts Israel under Sinai among those who did not receive. "All these" includes Moses (Heb 11:23–28), the people who crossed the Red Sea (11:29), the generation that took Jericho (11:30), the judges, David, Samuel, and the prophets (11:32). Those who lived in the land held it under the law. Hebrews says of all of them that they "did not receive what was promised" (11:39). The immediate context shows that what was promised includes the land: Abraham "stayed for a time in the land he had been promised, as in a foreign land" (11:9). He lived in the land and did not receive it. Occupancy is not reception.
 - Which Israel entered? Those who came out of Egypt "were unable to enter because of unbelief" (Heb 3:19). Rahab, a Canaanite, was spared "by faith" (11:31), and "her family has lived in Israel ever since" (Josh 6:25). Descent was not enough to enter the land, and it was not needed to belong to Israel.
 
-**Their reply.** Later Scripture calls the conquest the keeping of the promise to Abraham. God "made with him a covenant to give to his descendants the land of the Canaanites … and you have fulfilled your promise, for you are righteous" (Neh 9:8). "For he remembered his holy promise, and Abraham, his servant. … He gave them the lands of the nations" (Ps 105:42, 44).
+**Their reply.** Nehemiah and the psalmist connect Israel's possession of the land with God's promise to Abraham. God "made with him a covenant to give to his descendants the land of the Canaanites … and you have fulfilled your promise, for you are righteous" (Neh 9:8). "For he remembered his holy promise, and Abraham, his servant. … He gave them the lands of the nations" (Ps 105:42, 44).
 
 **The answer.** The same prayer and the same psalm say how the land was held. Nehemiah says Israel "sinned against your ordinances, by the observance of which a person shall live" (Neh 9:29). That is the principle Paul assigns to the law: "the law does not rest on faith; on the contrary, 'Whoever does the works of the law will live by them'" (Gal 3:12). Nehemiah prays as a slave in the land: "Here we are, slaves to this day—slaves in the land that you gave to our ancestors" (Neh 9:36). The psalm gives the purpose of the gift: "that they might keep his statutes and observe his laws" (Ps 105:45). What was given was held under the law and lost under it, and Paul says the promise cannot be received that way: "If it is the adherents of the law who are to be the heirs, faith is null and the promise is void" (Rom 4:14). Gen 17:8 promised the land to Abraham "for a perpetual holding," and Abraham received "not even a foot's length" (Acts 7:5). Hebrews is later than both Nehemiah and the psalm, and it looks back over the same history, from Moses to David and the prophets (Heb 11:23–32). Its verdict: "Yet all these … did not receive what was promised" (11:39).
 
