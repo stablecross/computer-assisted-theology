@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 13
+Version 14
 
 ## Introduction
 
@@ -249,6 +249,10 @@ The local context of the land promise gives a many: "as the dust of the earth" (
 **Their reply.** Context fixes it. The land promise in Gen 13:15 is followed at once by "I will make your seed as the dust of the earth" (13:16). Paul also uses the collective sense himself (Gal 3:29; Rom 4:18).
 
 **The answer.** Paul keeps the collective and places it in the one. Genesis itself uses the word both ways, so local context in one passage does not settle the reference of the promise across Genesis. Plural pronouns mark a collective reading where they occur (Gen 15:13). Whether singular pronouns mark an individual is disputed. T. D. Alexander and C. John Collins argue that they do, which would make Gen 22:17b ("his enemies") an individual seed inside Genesis itself. A rule that fixes meaning by local context alone cannot close the question. The one inspired author who closed it closed it against them.
+
+**Their reply.** Stephen joins the two. God "promised to give it to him as his possession and to his descendants after him" (Acts 7:5), and "his descendants would be resident aliens in a country belonging to others, who would enslave them and mistreat them during four hundred years" (7:6). The offspring of the land promise are the offspring who went down to Egypt.
+
+**The answer.** Paul gives a test of time that separates them. The law was added "until the offspring would come to whom the promise had been made" (Gal 3:19). When the law was given at Sinai, the offspring of Gen 15:13 and Acts 7:6 had already come, been enslaved, and been brought out. The offspring to whom the promise was made had not yet come. Paul names him: "who is Christ" (3:16). And Stephen does not say the enslaved descendants received the land. He says Abraham received "not even a foot's length" (Acts 7:5). Hebrews agrees: the patriarchs "died in faith without having received the promises" (Heb 11:13).
 
 **The same word in the Davidic promise.** God promises David, "I will raise up your offspring (זֶרַע) after you, who shall come forth from your body, and I will establish his kingdom. He shall build a house for my name, and I will establish the throne of his kingdom forever" (2 Sam 7:12–13). There the זֶרַע who receives the kingdom is one person. Paul names him: "Of this man's posterity God has brought to Israel a Savior, Jesus, as he promised" (Acts 13:23). He also cites "the holy promises made to David" for Christ's resurrection (Acts 13:34). Dispensationalists agree that the throne of 2 Sam 7 is Christ's. So they already read זֶרַע in a covenant promise as one person, fulfilled in Christ. Gal 3:16 reads the זֶרַע of the Abrahamic promise the same way.
 
