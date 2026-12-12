@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 17
+Version 18
 
 ## Introduction
 
@@ -129,6 +129,7 @@ Each answer has to pass three tests. If the entitlement is descent itself, the d
 | A corporate future or national continuance (Bock) | Jer 31:35–37; Jer 32:37–40; Ezek 37:16–24; Matt 19:28; Acts 1:6; Rom 11:26–29 | Which Israel?; Rom 11:26–29 gives them no land (Supporting points). |
 | A role or priority among the nations | Isa 2:2–4; Isa 61:6; Zech 8:20–23 | A role among the nations |
 | A priestly office in a future temple | Ezek 40–48; Num 25:10–13; Jer 33:17–22 | A change of law |
+| A reward inheritance in the kingdom for faithful believers (Dillow) | Rom 8:17; 1 Cor 6:9–10; Gal 5:21; Eph 5:5 | The land is entered only by resurrection or change (the reply on two inheritances) |
 | Past privileges | Rom 3:1–2; 9:4–5 | Not an entitlement among the heirs. Their purpose was to bring the Messiah (Rom 9:5), and Paul counts his descent as loss (Phil 3:7–8). |
 | Any of these, defended by "you are reinterpreting" | The common hermeneutic | Inspired practice contradicts their hermeneutic; Their rule makes man the arbiter of meaning |
 
@@ -291,6 +292,19 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **The answer.** τελειόω has several senses, and one is fulfillment: "in order to fulfill the scripture (ἵνα τελειωθῇ ἡ γραφή)" (John 19:28). Hebrews 11 is about the promise to Abraham that remains unfulfilled (11:13, 39), so in 11:40 the sense is the fulfillment of that promise. Hebrews 12 is about access to God. At Sinai, no one could approach and live: "If even an animal touches the mountain, it shall be stoned to death" (12:20). At Zion, we have come to God and to "the sprinkled blood" of Jesus (12:22–24). By a single offering Christ "has perfected for all time those who are sanctified" (10:14), so that "we have confidence to enter the sanctuary by the blood of Jesus" (10:19). The perfection of 12:23 is that access, not the delivery of the land promise.
 
+**Their reply.** Hebrews 11:40 does not establish that possession of the land is perfection. Israel's possession of Canaan perfected no one.
+
+**The answer.** Hebrews 11 establishes it. "Made perfect" is not moral perfection. Christ was "without sin" (Heb 4:15), yet God made him "perfect through sufferings" (2:10). The word means brought to completion. The land is in "what was promised": Abraham set out "for a place that he was to receive as an inheritance" (11:8), and he lived "in the land he had been promised, as in a foreign land" (11:9). They "did not receive what was promised, since God had provided something better so that they would not, apart from us, be made perfect" (11:39–40). The "since" explains why they did not receive. It explains it only if receiving what was promised would have brought them to completion. So receiving the land as promised is the promise brought to completion. If Israel's possession of Canaan perfected no one, it was not the receiving of what was promised.
+
+**Their reply.** Abraham "obtained the promise" (Heb 6:15), and the faithful "obtained promises" (11:33). So the promises to Abraham were received in stages, and the land under Joshua could be one of them.
+
+**The answer.** Obtaining a promise is not receiving what was promised.
+
+- Heb 6:15 is the birth of Isaac. Abraham waited twenty-five years for the son God promised (Gen 12:4; 21:5). Isaac is not the land. Nor is he the offspring to whom the promises were made, "who is Christ" (Gal 3:16). He is the son through whom that offspring would come: "It is through Isaac that descendants shall be named for you" (Heb 11:18). God said, "I will establish my covenant with him" (Gen 17:19). Isaac's birth is a prerequisite to the fulfillment of the promise of the land and the singular offspring, not that fulfillment.
+- Abraham "had received the promises" when he offered Isaac (11:17). He had been given them. Of the fulfillment, Hebrews says, "All of these died in faith without having received the promises, but from a distance they saw and greeted them" (11:13).
+- Heb 11:33 uses the verb of 6:15 (ἐπέτυχον, ἐπέτυχεν). If Joshua's possession is among the promises of 11:33, it is not what was promised to Abraham. If it is what was promised, they did not receive it (11:39).
+- "All these" includes "the prophets" (11:32), among them Haggai and Zechariah, who prophesied "to the Jews who were in Judah and Jerusalem" after the return (Ezra 5:1). People living in the land after the exile did not receive what was promised.
+
 **Their reply.** "Thus the LORD gave to Israel all the land that he swore to their ancestors to give them; and having taken possession of it, they settled there" (Josh 21:43). "Not one of all the good promises that the LORD had made to the house of Israel had failed; all came to pass" (21:45). Nehemiah and the psalmist say the same. God "made with him a covenant to give to his descendants the land of the Canaanites … and you have fulfilled your promise, for you are righteous" (Neh 9:8). "For he remembered his holy promise, and Abraham, his servant. … He gave them the lands of the nations" (Ps 105:42, 44). So Israel inherited the land before Abraham.
 
 **The answer.** Four things answer it.
@@ -300,6 +314,18 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 - Hebrews looks back over the history that Joshua, Nehemiah, and the psalm recount, and it puts Israel under Sinai among those who did not receive. "All these" includes Moses (Heb 11:23–28), the people who crossed the Red Sea (11:29), the generation that took Jericho (11:30), the judges, David, Samuel, and the prophets (11:32). Those who lived in the land held it under the law. Hebrews says of all of them that they "did not receive what was promised" (11:39). The immediate context shows that what was promised includes the land: Abraham "stayed for a time in the land he had been promised, as in a foreign land" (11:9). He lived in the land and did not receive it. Occupancy is not reception.
 - Which Israel entered? Those who came out of Egypt "were unable to enter because of unbelief" (Heb 3:19). Rahab, a Canaanite, was spared "by faith" (11:31), and "her family has lived in Israel ever since" (Josh 6:25). Descent was not enough to enter the land, and it was not needed to belong to Israel.
 
+**Their reply.** Nehemiah says God fulfilled his covenant with Abraham (Neh 9:8). Deut 9:5 grounds the entry in the oath, not in Israel's righteousness. The grant rested on the promise. Only continued enjoyment was subject to Mosaic conditions. The sequence is promise, possession, disobedience, discipline, and the discipline does not change the ground of the grant.
+
+**The answer.** Nehemiah says what was fulfilled: the covenant "to give to his descendants the land" (Neh 9:8). God gave it. Nehemiah does not say Abraham received it, or that anyone held it "for a perpetual holding" (Gen 17:8). A holding whose enjoyment is subject to Mosaic conditions is not the perpetual holding, because a later law cannot add conditions to the promise: "once a person's will has been ratified, no one adds to it or annuls it" (Gal 3:15).
+
+The reply's sequence leaves out Sinai. Nehemiah does not. Between the covenant with Abraham (Neh 9:7–8) and the possession (9:23–25), God "came down also upon Mount Sinai … and gave them … a law through your servant Moses" (9:13–14). Stephen says the same. The ancestors brought in "the tent of testimony," made "as God directed when he spoke to Moses," when they dispossessed the nations (Acts 7:44–45).
+
+The whole sequence is this. The promise. The law, added "until the offspring would come to whom the promise had been made" (Gal 3:19). Possession under the law. The law broken: "a covenant that they broke" (Jer 31:32). Discipline: "slaves in the land that you gave to our ancestors" (Neh 9:36). A new covenant (Jer 31:31). Christ, its mediator, "so that those who are called may receive the promised eternal inheritance" (Heb 9:15).
+
+Paul keeps the two covenants apart. "These women are two covenants. One woman, in fact, is Hagar, from Mount Sinai, bearing children for slavery" (Gal 4:24). "The child of the slave will not share the inheritance with the child of the free woman" (4:30). So the language of possession and fulfillment under Moses stays with Moses. Nehemiah's "fulfilled" says God gave what he swore. It does not say the heirs received what was promised. Counting the holding under Moses as reception of the promise to Abraham makes those under the law the heirs, and "if it is the adherents of the law who are to be the heirs, faith is null and the promise is void" (Rom 4:14). "The promise that he would inherit the world did not come to Abraham or to his descendants through the law but through the righteousness of faith" (Rom 4:13).
+
+No holding under Moses can be any part of the inheritance. Abraham will receive it, because "it is impossible that God would prove false" (Heb 6:18). He is dead, so he receives it by resurrection, in the kingdom (Matt 8:11). Only the saved receive it (1 Cor 6:9). And the law gives no one life: "if a law had been given that could make alive, then righteousness would indeed come through the law" (Gal 3:21).
+
 **Their reply.** The conquest was a historical realization of the Abrahamic inheritance, and the resurrection is its ultimate fulfillment. The corporate inheritance came before Abraham's personal possession. One inheritance does not require one simultaneous realization.
 
 **The answer.** The reply divides what Scripture makes one. It divides the corporate from the individual, the historical from the ultimate, and one inheritance into many. Scripture has one seed (Gal 3:16), "one body" (Eph 4:4), and one inheritance (Gal 3:18).
@@ -307,6 +333,17 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 In Christ the corporate and the individual are one: "just as the body is one and has many members, and all the members of the body, though many, are one body, so it is with Christ" (1 Cor 12:12). Paul joins heirship to that body: the Gentiles "have become fellow heirs, members of the same body, and sharers in the promise in Christ Jesus" (Eph 3:6). Hebrews says how God realizes the inheritance: the faithful "would not, apart from us, be made perfect" (Heb 11:40). That is what God has revealed, and a logical possibility set against it has no warrant. A realization received by one part of the body, while Abraham has "not even a foot's length" (Acts 7:5), is not the inheritance promised to the body.
 
 The promise was made to Abraham's offspring, "who is Christ" (Gal 3:16), and the law was added "until the offspring would come to whom the promise had been made" (3:19). Christ and his body cannot be separated: "the church, which is his body, the fullness of him who fills all in all" (Eph 1:23). The faithful before Christ belong to Christ, and that is why Hebrews has them wait for the rest of his body. A fulfillment received before the offspring came, and apart from the rest of his body, would be an inheritance outside Christ. There is no such inheritance.
+
+**Their reply.** Salvation is necessary for the inheritance but not sufficient. Free Grace writers such as Joseph Dillow (*The Reign of the Servant Kings*) distinguish two inheritances: salvation, for every believer, and the kingdom, a reward for believers who suffer with Christ (Rom 8:17) and do not forfeit it by sin (1 Cor 6:8–10; Gal 5:21; Eph 5:5). The joint heirs reign with Christ in the millennium. Equality in salvation then leaves room for differences in the kingdom, including a national role for Israel.
+
+**The answer.** Salvation is necessary and sufficient.
+
+- Rom 8:17 has one class of heirs: "if children, then heirs, heirs of God and joint heirs with Christ." The heirs of God and the joint heirs with Christ are the same children. Paul says it again: "if a child then also an heir, through God" (Gal 4:7). "If, in fact, we suffer with him" is not a second test. The conjunction is εἴπερ, the word of 8:9: "you are in the Spirit, since the Spirit of God dwells in you." Every believer shares Christ's sufferings, because every believer has been crucified with him (Gal 2:19–20).
+- In 1 Cor 6 the ἄδικοι are the unbelievers before whom the Corinthians went to court, set against the saints (6:1, 6). Paul's charge in 6:8 is that the saints were doing what the unrighteous do, not that they were not saints. The ἄδικοι are a class of people, not a description of a deed: "there will be a resurrection of both the righteous and the unrighteous" (Acts 24:15). Believers are in the first class by a righteousness that is not their own, "apart from law" (Rom 3:21–22). Christ suffered "the righteous for the unrighteous, in order to bring you to God" (1 Pet 3:18). Paul tells the Corinthians what they were: "And this is what some of you used to be. But you were washed, you were sanctified, you were justified" (1 Cor 6:11).
+- A kingdom earned by conduct is an inheritance from the law, and "if the inheritance comes from the law, it no longer comes from the promise" (Gal 3:18).
+- "Those whom he justified he also glorified" (Rom 8:30). There is "one hope of your calling, one Lord, one faith, one baptism" (Eph 4:4–5), and the one Spirit is "the pledge of our inheritance" (1:14). The "our" joins Jew and Gentile (1:11–13). One inheritance.
+
+The reply follows the same pattern as the rest of the system. It identifies the heirs by the flesh, which Paul forbids: "it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants" (Rom 9:8). It then has the inheritance kept by conduct, which the flesh cannot do: God "has done what the law, weakened by the flesh, could not do" (Rom 8:3).
 
 **Their reply.** The land and the heavenly city are two promises. Walvoord holds that the land concerns the future kingdom on earth and the city concerns eternity, and that Abraham believed both.
 
