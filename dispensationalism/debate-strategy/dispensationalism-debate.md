@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 18
+Version 19
 
 ## Introduction
 
@@ -316,15 +316,19 @@ The heirs are Abraham, Isaac, Jacob, the faithful of Heb 11, and the sojourners 
 
 **Their reply.** Nehemiah says God fulfilled his covenant with Abraham (Neh 9:8). Deut 9:5 grounds the entry in the oath, not in Israel's righteousness. The grant rested on the promise. Only continued enjoyment was subject to Mosaic conditions. The sequence is promise, possession, disobedience, discipline, and the discipline does not change the ground of the grant.
 
-**The answer.** Nehemiah says what was fulfilled: the covenant "to give to his descendants the land" (Neh 9:8). God gave it. Nehemiah does not say Abraham received it, or that anyone held it "for a perpetual holding" (Gen 17:8). A holding whose enjoyment is subject to Mosaic conditions is not the perpetual holding, because a later law cannot add conditions to the promise: "once a person's will has been ratified, no one adds to it or annuls it" (Gal 3:15).
+**The answer.** Nehemiah says what was fulfilled: the covenant "to give to his descendants the land" (Neh 9:8). God kept his word to give. Giving is God's act. Receiving what was promised is the heirs' possession: to Abraham himself, "for a perpetual holding" (Gen 17:8). Nehemiah does not say Abraham received it, or that anyone held it for a perpetual holding. Under Sinai, God gave, and no heir received. A holding whose enjoyment is subject to Mosaic conditions is not the perpetual holding, because a later law cannot add conditions to the promise: "once a person's will has been ratified, no one adds to it or annuls it" (Gal 3:15).
 
 The reply's sequence leaves out Sinai. Nehemiah does not. Between the covenant with Abraham (Neh 9:7–8) and the possession (9:23–25), God "came down also upon Mount Sinai … and gave them … a law through your servant Moses" (9:13–14). Stephen says the same. The ancestors brought in "the tent of testimony," made "as God directed when he spoke to Moses," when they dispossessed the nations (Acts 7:44–45).
 
-The whole sequence is this. The promise. The law, added "until the offspring would come to whom the promise had been made" (Gal 3:19). Possession under the law. The law broken: "a covenant that they broke" (Jer 31:32). Discipline: "slaves in the land that you gave to our ancestors" (Neh 9:36). A new covenant (Jer 31:31). Christ, its mediator, "so that those who are called may receive the promised eternal inheritance" (Heb 9:15).
+The whole sequence is this. The promise. The law, added "until the offspring would come to whom the promise had been made" (Gal 3:19). Possession under the law. The law broken: "a covenant that they broke" (Jer 31:32). Discipline: "slaves in the land that you gave to our ancestors" (Neh 9:36). A new covenant (Jer 31:31). Christ, its mediator, "so that those who are called may receive the promised eternal inheritance, because a death has occurred" (Heb 9:15). That covenant "is not in force as long as the one who made it is alive" (9:17). The inheritance promised to Abraham is received under it, so no one received the inheritance before Christ's death. Hebrews ties "the promised eternal inheritance" to Abraham. Believers are "the heirs of the promise" in the passage on God's oath to Abraham (6:13–17), and Abraham set out for "a place that he was to receive as an inheritance" (11:8).
 
 Paul keeps the two covenants apart. "These women are two covenants. One woman, in fact, is Hagar, from Mount Sinai, bearing children for slavery" (Gal 4:24). "The child of the slave will not share the inheritance with the child of the free woman" (4:30). So the language of possession and fulfillment under Moses stays with Moses. Nehemiah's "fulfilled" says God gave what he swore. It does not say the heirs received what was promised. Counting the holding under Moses as reception of the promise to Abraham makes those under the law the heirs, and "if it is the adherents of the law who are to be the heirs, faith is null and the promise is void" (Rom 4:14). "The promise that he would inherit the world did not come to Abraham or to his descendants through the law but through the righteousness of faith" (Rom 4:13).
 
 No holding under Moses can be any part of the inheritance. Abraham will receive it, because "it is impossible that God would prove false" (Heb 6:18). He is dead, so he receives it by resurrection, in the kingdom (Matt 8:11). Only the saved receive it (1 Cor 6:9). And the law gives no one life: "if a law had been given that could make alive, then righteousness would indeed come through the law" (Gal 3:21).
+
+**Their reply.** Gal 3:15 is about a human will, not God's covenant, and so is Heb 9:16–17. Neither applies to the covenant with Abraham.
+
+**The answer.** The Greek is the same word. Paul writes of a human διαθήκη "once ratified" (Gal 3:15) and of a διαθήκη "previously ratified by God" (3:17). Stephen uses it of "the covenant of circumcision" (διαθήκην περιτομῆς, Acts 7:8). The NRSV's "will" in Gal 3:15 is the translators' choice. Paul is reasoning from human agreements in general: "I give an example from daily life" (κατὰ ἄνθρωπον λέγω). The argument uses only ratification. Once a διαθήκη is ratified, "no one adds to it or annuls it" (3:15), whether it is a covenant or a will. Heb 9:16–17 is also read both ways; some take the death to be that of the sacrifice that ratifies a covenant. On either reading the death is Christ's, and the new covenant is not in force before it (9:15).
 
 **Their reply.** The conquest was a historical realization of the Abrahamic inheritance, and the resurrection is its ultimate fulfillment. The corporate inheritance came before Abraham's personal possession. One inheritance does not require one simultaneous realization.
 
@@ -360,6 +364,16 @@ The reply follows the same pattern as the rest of the system. It identifies the 
 The schools do not agree on who these survivors are. My question for my opponent: do they belong to the body of Christ? Walvoord answers no. He writes that "the baptism of the Holy Spirit is never found after the rapture of the church," and he ties that baptism to "union with Christ" (*The Person of the Holy Spirit*). Blaising answers yes, and gives his reason. After the rapture "the reality of salvation reforms, and salvation is only in Christ. And as it reforms, that relationship to Christ reforms with it, and those people are parts of His body." Of the millennium, he says that those "who are mortals that come to faith are part of that body" (Craig Blaising with Darrell Bock, "Progressive Dispensationalism, Kingdom Theology, and Historic Premillennialism (Part 2)," *The Table Podcast*, Hendricks Center, October 20, 2026).
 
 Blaising's reason is the pressure point. If salvation is only in Christ, Walvoord's answer leaves saved people outside the one body, though Paul says "in the one Spirit we were all baptized into one body—Jews or Greeks" (1 Cor 12:13). Heirship comes by being in Christ: "As many of you as were baptized into Christ have clothed yourselves with Christ … And if you belong to Christ, then you are Abraham's offspring, heirs according to the promise" (Gal 3:27, 29). So on Walvoord's answer, the survivors who hold the land are not heirs of the promise. On Blaising's answer, the mortals who hold the land are members of Christ's body, heirs under Gal 3:29, not a descent group. Then my opponent must either name an entitlement that national Israel holds within the body of Christ, or set Δ to zero and become indistinguishable from a covenantal premillennialist.
+
+**Their reply.** Granted that no one received the inheritance before Christ. After Christ, ethnic Israel receives the land in the millennium.
+
+**The answer.** Five things answer it.
+
+1. One inheritance, received together. The faithful "would not, apart from us, be made perfect" (Heb 11:40). The heirs receive when Abraham does, and Abraham receives by resurrection. Mortal Israel receiving in the millennium while Abraham has been raised divides the one inheritance.
+2. "Flesh and blood cannot inherit the kingdom of God" (1 Cor 15:50). Entry is by resurrection or by the change at Christ's coming (15:51–52). Their own reading of Matt 25:34 has flesh and blood inheriting, as shown above.
+3. John names those who reign in the thousand years: "those who share in the first resurrection" (Rev 20:6), whom the Lamb made from "every tribe and language and people and nation" (5:9–10).
+4. If mortal Israelites who believe in the millennium are members of Christ's body, as Blaising holds, they inherit as members of Christ (Gal 3:29), not by descent. If they are not, as Walvoord holds, they are not heirs.
+5. After Christ, the promised inheritance is received by "those who are called," under the new covenant (Heb 9:15), where "there is no longer Jew or Greek" among the heirs (Gal 3:28–29). The millennium comes after Christ.
 
 **Their reply on Isaiah.** Isa 65:20 has death in the coming kingdom. They read 65:17–25 as a new creation that unfolds in stages, so the passage covers both a millennium and the eternal state.
 
