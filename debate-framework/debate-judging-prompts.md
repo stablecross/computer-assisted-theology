@@ -1,6 +1,6 @@
 # Debate Judging Prompts
 
-Version 1
+*Version 1.*
 
 Attach two files: the debate record and debate-criteria.md. Send everything above Stage 3 as one message. Stage 3 is a separate message, sent only to challenge a ruling.
 
@@ -23,8 +23,8 @@ This is one task. Do Stage 1 and Stage 2 in a single response, in order. Do not 
 
 Present the report in this order:
 
-1. **Summary.** The decision on each thesis; the tally; and the issue table with one line per issue: number, proponent, proposition, verdict, and the premise the verdict turns on.
-2. **Issue table as CSV.** The same issue table in a code block, as comma-separated values with a header row, one row per issue, so it can be pasted into a spreadsheet and sorted. Columns: Issue, Proponent, Proposition (quoted), Lines, Verdict, Provisional (Yes or blank), Turns on. Put any field that contains a comma or a quotation mark in double quotes, and double any quotation mark inside it. Include issues that are Not in dispute or Off-resolution, with that verdict.
+1. **Summary.** The decision on the resolution, or on each thesis; the tally; and the issue table with one line per issue: number, proponent, verdict, proposition, and the premise the verdict turns on.
+2. **Issue table as CSV.** The same issue table in a code block, as comma-separated values with a header row, one row per issue, so it can be pasted into a spreadsheet and sorted. Columns: Issue, Proponent, Verdict, Provisional (Yes or blank), Proposition (quoted), Lines, Turns on. Put any field that contains a comma or a quotation mark in double quotes, and double any quotation mark inside it. Include issues that are Not in dispute or Off-resolution, with that verdict.
 3. **The Stage 1 record.**
 4. **The Stage 2 workings.** Give full workings for each issue whose verdict depends on a disputed premise. For the others, the summary line is enough.
 
@@ -40,13 +40,13 @@ Do sections 1 and 2 of the criteria. Weigh no evidence and rule on no issue unti
 4. **Senses of load-bearing terms.** For each term an issue turns on that has more than one sense in the record: each side's definition, quoted with location, and which sense each side uses in each claim. For relational terms (for example, recipient, receive, obtain, fulfill), record the role each claim uses: the party addressed, the party who receives, or the party who obtains. Note where a side uses the other side's term in the other side's sense. Record any framework the term applies under (§1.9) and each claim's quantifier (§1.10).
 5. **Concessions.** Each concession, correction, or withdrawal, quoted with location and scope (§1.5).
 6. **Stated methods and shared premises** (§§1.6–1.7).
-7. **Issue table.** One row per disputed proposition, with these columns: number; proponent; proposition, quoted, with location; scope; response, quoted, with location; the respondent's position under §1.5; the lines offered for the proposition, in this post and elsewhere; the burden and standard.
+7. **Issue table.** One row per issue under §2.1, with these columns: number; proponent; proposition, quoted, with location; scope; response, quoted, with location; the respondent's position under §1.5; the lines offered for the proposition, in this post and elsewhere; the burden and standard.
 
    The scope column gives the proposition's subject, what it predicates of the subject, the relation each relational term names, its quantifier, and any framework or time on which the dispute turns (§§1.9–1.10). If the proposition answers an earlier statement, quote the statement that fixes its scope. Each item is taken from the claimant's own words.
 
    Before entering a proposition, confirm that its words are the proponent's own. A sentence a debater quotes from the other side belongs to the other side (§2.1).
 
-   List every disputed proposition from both sides. Mark propositions that are Not in dispute or Off-resolution, and give the reason (§§2.1–2.4). A proposition whose every element, in the claimant's sense, the other side concedes is Not in dispute (§2.4).
+   List every issue from both sides under §2.1, including claims granted for argument's sake or left without a position. Mark propositions that are Not in dispute or Off-resolution, and give the reason (§§2.1–2.4). A proposition whose every element, in the claimant's sense, the other side concedes is Not in dispute (§2.4).
 
    An issue is a proposition, not a sentence. Merge repeated proofs of the same proposition into one row, and list their locations together. Split two claims into two rows whenever one could be established while the other remains open. The number of rows has no bearing on either decision.
 8. **Text index.** Each text cited in the record, and every issue it bears on.
@@ -73,7 +73,7 @@ Then:
 8. **Self-challenge.** For each verdict, state the strongest challenge from the record that each side could bring under Stage 3, and retest the step it targets. Report any change with its grounds.
 9. **Consistency check.** Compare every pair of verdicts. Where two conflict, retest the step that produced the conflict before reporting either (§5.5). Where a retest changes a step, retest every ruling and thesis that used it, including those whose verdict does not change (§9.6).
 10. **Methods and form.** Sections 6 and 7.
-11. **Decision.** Section 8. Rule each thesis from the thesis map: Established if every issue on at least one route is Established; Refuted if it entails a Refuted issue or its negation is established; otherwise Not shown, naming for each route the issue that stops it (§8.2). Name each proposition both sides actually disputed, and decide it.
+11. **Decision.** Section 8. If there is an agreed resolution, rule it Established, Not shown, or Refuted, and name the issue or issues that decide it (§8.1). Otherwise, rule each thesis from the thesis map: Established if every issue on at least one route is Established; Refuted if it entails a Refuted issue or its negation is established; otherwise Not shown, naming for each route the issue that stops it (§8.2). In either case, name each proposition both sides actually disputed, and decide it.
 12. **Tally.** Count from the issue table only, by the side that asserted each proposition (§8.3). List the issues in each cell. Any count reported anywhere, including in later replies, comes from this table. The tally is reported, but it does not decide the debate (§8.3).
 13. **Audit.** Before reporting, check every ruling against these tests, and correct any that fail:
     - the verdict tests the proposition as quoted, in its author's sense and at its author's quantifier, not its negation or a nearby proposition;

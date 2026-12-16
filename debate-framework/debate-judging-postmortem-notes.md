@@ -1,8 +1,8 @@
-# Debate judging: notes for a postmortem
+# Debate Judging Postmortem Notes
 
 *Version 1.*
 
-Notes toward a postmortem of the AI judging of the Dispensationalism debate between stablecross (S) and LaymansSeminary (L). The judges were Grok, Fable (Claude Fable 5.2), Astra (GPT-6.3 Extra High) and Claude. Line numbers are D numbers in the debate record.
+This postmortem of a debate on Dispensationalism, between stablecross (S) and LaymansSeminary (L), shows the difficulties AIs, and humans, have in judging debates. The judges were Astra (GPT-6.3 Extra High), Fable (Claude Fable 5.2 Extra) and Grok (4.7 Expert), and they reached different results. Opus (Claude Opus 5.5 High) helped S write his challenges, and in doing so it judged the rulings too. This document explains why the results differed. It is meant to set each debater's expectations: how the process works, why it works that way, why it has rules for challenging a ruling, and why each debater should be diligent in challenging rulings. Hopefully a fixed point can be reached where a ruling no longer changes under challenges, but there are no guarantees.
 
 ## 1. Why judging this debate is hard for an AI
 
@@ -14,9 +14,11 @@ Notes toward a postmortem of the AI judging of the Dispensationalism debate betw
 
 **No memory between rounds.** Each Stage 3 round re-reads the record and the earlier rulings. The reasoning of the previous round survives only as written text, so the model can rebuild it differently. Fable kept issues 6, 7 and 12 at Not shown across rounds, each time on a new ground.
 
-**The assisting model made errors too.** See section 4. Each of them cost a round.
+**Opus made errors too.** See section 4. Each of them cost a round.
 
 ## 2. Why the errors run against S
+
+Every challenge in these rounds came from S. L challenged no ruling. So the errors in section 3 are the ones S's challenges exposed, and a challenge from L could expose errors that ran the other way. The reasons below are why the errors are expected to run against S.
 
 **L's thesis is itself a crossing of streams.** L's case is that a holding under Moses was a receipt under Abraham: the "ground" is Abrahamic and the "administration" Mosaic. S's case keeps the two covenants apart. When a judge loses track of which covenant a term belongs to, it merges them, and merging is L's position. So a careless judge drifts toward L, because carelessness looks like his argument. It almost never drifts toward S, because keeping the covenants separate takes deliberate effort.
 
@@ -26,7 +28,7 @@ Notes toward a postmortem of the AI judging of the Dispensationalism debate betw
 
 This is not a bias toward Dispensationalism as a theology. **L's argument is built from the materials a careless judge reaches for by default.**
 
-S's comment on that sentence: "With a broad brush, you've painted your kind as careless." For this run the brush fits. Grok, Fable, Astra and Claude each made the error, and so did the assisting model.
+S's comment on that sentence: "With a broad brush, you've painted your kind as careless." For this run the brush fits. Grok, Fable, Astra and Opus each made the error.
 
 ## 3. Faults the judges made repeatedly
 
@@ -47,7 +49,7 @@ S's comment on that sentence: "With a broad brush, you've painted your kind as c
 | Right verdict, wrong route | Astra S51: Established by treating election as selection *for* a place in the line, which is L's order. S's order is election *into* the covenant, which then gives its promises to its members (D260, D262). |
 | Corrections not carried to sister rows | Every judge. Each fix applied only to the row named in the challenge. |
 
-## 4. Errors made by the assisting model (Claude)
+## 4. Errors made by Opus while helping S
 
 - Compared Astra with the wrong scoring file.
 - Flipped on Astra's #19 before rereading §1.4.
@@ -58,7 +60,6 @@ S's comment on that sentence: "With a broad brush, you've painted your kind as c
 - Recommended Gen 48:5 for the adoption argument. Ephraim and Manasseh had their own allotments.
 - Wrote "Nothing in the record ties the resurrection to the joint completion."
 - Wrote "No rival reading remains" in an S36 challenge, which the criteria's own §3.4 forbids.
-- Read S20 where S wrote S29.
 - S60: misread L's D947 "necessarily cancels" as "never cancels." Astra caught it.
 - S05: used a premise that was too broad ("every covenant benefit is something Christ receives"). Astra rightly answered it with S's own D1150.
 - S05: told S that Astra was right and to stop, before checking Fable's reading of the same sentence, which fixed the domain correctly from D86.

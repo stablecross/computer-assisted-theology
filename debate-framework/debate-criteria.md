@@ -1,6 +1,6 @@
 # Debate Scoring Criteria
 
-Version 1
+*Version 1.*
 
 These criteria are for debates about what texts say and how much it proves, where the sides state which texts they accept (1.7). Score a debate in the order below, and report each step separately. The same rules bind both debaters and the judge. Whoever asserts a proposition must support it. A verdict follows the arguments. It does not follow pressure, repetition, or the order in which arguments were heard.
 
@@ -35,7 +35,7 @@ These criteria are for debates about what texts say and how much it proves, wher
 
 ## 2. Fix the issues
 
-1. **An issue is a claim that is disputed or whose proof is challenged.** Quote the claim from the side that asserts it, and quote the response. If the respondent concedes the claim and does not dispute its proof, record it as **Not in dispute**. It is not scored. If the respondent takes no position and raises no challenge, the proof is still tested (section 5). A post's title, headline, or framing question is the poster's framing. It is not the other side's thesis, and it does not fix the issue. A sentence a debater quotes from the other side is the other side's claim, not the quoting debater's. A proposition first stated in the other side's question or paraphrase belongs to the side that stated it. A statement of what the other side's proof must show is a burden statement, applied under 1.4 and 3.7, not a proposition. Before entering a proposition, confirm that its words are the proponent's own.
+1. **An issue is a claim that is disputed, whose proof is challenged, or that the respondent neither concedes nor disputes.** Quote the claim from the side that asserts it, and quote the response. If the respondent concedes the claim and does not dispute its proof, record it as **Not in dispute**. It is not scored. A claim the respondent grants for argument's sake, or on which it takes no position, is not conceded, and its proof is still tested (section 5). A post's title, headline, or framing question is the poster's framing. It is not the other side's thesis, and it does not fix the issue. A sentence a debater quotes from the other side is the other side's claim, not the quoting debater's. A proposition first stated in the other side's question or paraphrase belongs to the side that stated it. A statement of what the other side's proof must show is a burden statement, applied under 1.4 and 3.7, not a proposition. Before entering a proposition, confirm that its words are the proponent's own.
 2. **An issue must bear on the resolution.** State in one sentence which resolution or thesis the issue bears on, and how. An issue that bears on none is recorded as **Off-resolution** and is not scored.
 3. **The proposition is frozen.** Score each issue on the proposition as quoted. An answer to a different proposition is not an answer to this one. Watch for these substitutions in particular:
    - some for all, or all for some;
@@ -123,7 +123,7 @@ For each method recorded under 1.6:
 
 ## 7. Score the form
 
-A debate is well formed when each side states its position and defines its terms before arguing. Many debates are not. Score an ill-formed debate anyway, and record its faults of form here. Faults of form are reported beside the decision. They do not change the ruling on any proof or on the resolution. If a fault of form also affects a proof, the effect is ruled on in section 5.
+A debate is well formed when the sides agree on a resolution, and each side states its position and defines its terms before arguing. Many debates are not. Score an ill-formed debate anyway, and record its faults of form here. A debate without an agreed resolution is recorded once, as a fault of the debate (1.3). Faults of form are reported beside the decision. They do not change the ruling on any proof or on the resolution. If a fault of form also affects a proof, the effect is ruled on in section 5.
 
 Record each fault with a quotation and its location. Use these:
 
