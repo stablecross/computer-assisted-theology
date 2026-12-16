@@ -1,10 +1,10 @@
 # Dispensationalism Debate
 
-Version 20
+Version 21
 
 ## Introduction
 
-In the March/April timeframe of 2026 @LaymanSeminary and I started discussing having a debate on Dispensationalism. He would take the “pro” side and I would take the “con” side. As of November, this debate has yet to take place. Nevertheless, this document outlines my strategy and tactics for the debate.
+In the March/April timeframe of 2026 @LaymansSeminary and I started discussing having a debate on Dispensationalism. He would take the “pro” side and I would take the “con” side. As of November, this debate has yet to take place. Nevertheless, this document outlines my strategy and tactics for the debate.
 
 ## Strategy
 
