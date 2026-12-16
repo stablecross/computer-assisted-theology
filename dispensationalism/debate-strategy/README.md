@@ -1,12 +1,12 @@
 # debate-strategy
 
-*Version 1.*
+*Version 2.*
 
 One side's preparation for the debate on Dispensationalism.
 
 ## What this is
 
-stablecross wrote this document to prepare for the debate with @LaymansSeminary, whose record is in [dispensationalism/debate/](https://github.com/stablecross/computer-assisted-theology/tree/main/dispensationalism/debate). It is one side's preparation, not a neutral account of the debate.
+stablecross wrote this document to prepare for the debate with @LaymansSeminary, whose record is in [dispensationalism/debate-ls-wrf3-2026-12/](https://github.com/stablecross/computer-assisted-theology/tree/main/dispensationalism/debate-ls-wrf3-2026-12). It is one side's preparation, not a neutral account of the debate.
 
 ## The document
 
