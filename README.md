@@ -1,8 +1,12 @@
 # computer-assisted-theology
 
+*Version 2.*
+
 Theology argued from Scripture, reviewed by AI models under published criteria. Bug reports welcome.
 
-## What this is
+## Introduction
+
+### Theology tested like software
 
 This repository holds theological papers written the way software is written.
 
@@ -10,7 +14,7 @@ Each paper states its claim at the top and argues it step by step. Its premises 
 
 Each paper is then tested. The tests are reviews by AI models working under published criteria, described below. A defect found by a reviewer is logged, and the paper is corrected in a new version.
 
-## Why
+### The precedent: computer-checked proofs
 
 Mathematics has already made this move.
 
@@ -23,9 +27,9 @@ In 1976, Kenneth Appel and Wolfgang Haken proved the four-color theorem: any map
 
 Many mathematicians refused to accept a proof they could not check by hand. In 2005, the whole proof was checked again, step by step, by a proof-checking program. Today AI models help mathematicians both find proofs and check them.
 
-This repository follows both parts of that example. The papers were drafted with computer assistance, and they are tested by computer review. The author is responsible for every claim in them.
+This repository follows both parts of that example. The papers were drafted with computer assistance, and they are tested by computer review. Each paper's authors are responsible for every claim in it.
 
-## Why theology has not made this move
+### Why language models can review theology
 
 Mathematics can be checked by machine because it fixes three things in advance:
 
@@ -41,19 +45,19 @@ The AI models used here are large language models (LLMs), and they are built for
 
 A theological argument is a long chain of inferences from texts. One step that does not follow breaks the chain. Human reviewers are few and slow, and most come to an argument having already accepted or rejected its conclusion. An AI model can read the whole chain and test each step against a published standard. It does not tire, and it can be run again after every revision. (The first evaluations of the four papers in [abrahamic-covenant/](https://github.com/stablecross/computer-assisted-theology/tree/main/abrahamic-covenant) and [ezekiel/](https://github.com/stablecross/computer-assisted-theology/tree/main/ezekiel) by GPT-6.1 Sol at maximum effort took two hours in all.) So a paper can be tested the way code is tested: checked again after every change.
 
-## What this does not claim
+### Limits of the method
 
 Theology is not mathematics. The premises are texts, and reading a text is not a deduction. So these papers are not proofs, and a passing review does not make a conclusion true.
 
 AI models are imperfect reviewers. They miss real errors. They also report errors that are not there. Different models reach different findings, and a model's findings change from one version to the next. One model's review can lead another model to revise its own. A more capable model may find what earlier models missed, and the review cycle then starts again. The models may never fully agree with one another.
 
-So agreement among models is not the test. A reviewer's finding is itself tested: the criteria require whoever reports a defect to demonstrate it.
+So agreement among models is not the test, any more than agreement among scholars is. Nevertheless, disagreement is useful. When reviewers disagree about a step, the disagreement shows which step to examine. A reviewer's finding is itself tested: the criteria require whoever reports a defect to demonstrate it.
 
 A model's answer can be steered by how the question is asked. The same is true of people. So the review prompt is fixed and published, and it asks only whether each step follows, not whether a conclusion is true. Anyone can rerun it, on any model, or with a prompt aimed at refuting the paper. A finding counts only if its reason holds under the criteria, using nothing the corpus does not supply. That rule binds a human reviewer as much as a model.
 
 This is not an attempt to train an AI model to a theological system. Any model can be trained to give answers congenial to a particular system. The models here are not taught what to conclude. They are asked whether each step follows from the texts and steps before it. The goal is inference, not pedagogy.
 
-## How the papers are tested
+## Papers
 
 ### How a paper is laid out
 
@@ -120,7 +124,7 @@ The criteria hold conclusions to the same kind of bar. Reading a text is a judgm
 
 So a conclusion that falls short of Established is not thereby false. Only Refuted means false. Readers on every side will find that something they believe falls short. That is a result of the bar, not a verdict on the belief.
 
-## Usage
+### How to review a paper
 
 To review a paper, give an AI model these files:
 
@@ -150,7 +154,7 @@ Model size matters. In one trial, a model small enough to run on a laptop (an M5
 
 A finding you believe is correct can be filed as a bug report.
 
-### When two papers conflict
+#### When two papers conflict
 
 Suppose systemA.md and systemB.md argue theses that cannot both be true, and each has been reviewed as Established. Then at least one review is wrong. Established means no admissible countermodel survives, and each paper is a countermodel to the other. So a paper's standing holds only until it is reviewed against any paper that contradicts it.
 
@@ -171,7 +175,7 @@ To resolve the conflict, review the papers together, with the papers on both sid
 
 The review can end three ways. One thesis is Established and the other drops. Both are Supported, and one is ahead on named data. Or both are Not shown, which means the corpus does not settle the question. The third is a legitimate result: the bar exists so that the method says so when the texts do not decide.
 
-## How to report a bug
+### How to report a bug
 
 Open an issue. Name the paper, its version, and the step.
 
@@ -185,6 +189,12 @@ Say which kind of defect you are reporting:
 Show the defect. "This step seems weak" is not a bug report. "Step 7 needs X, and X is not in steps 1–6 or in the corpus" is.
 
 Reports produced with an AI model are welcome. Say which model and version you used.
+
+## Debates
+
+Debates are judged much as papers are reviewed: under published criteria, and by the same rules for both sides and for the judge. They are treated separately for three reasons. First, a debate is not laid out as a paper is. Its arguments are spread across posts, with no numbered steps, so the judge must first fix the record and the issues. Second, each side may use a key term in its own sense, so the judge must record each side's sense and score each claim in that sense. Third, a debate has no fixed corpus. The sides state which texts they accept, and the judge works from those.
+
+Debates are judged under their own criteria, in [debate-framework/](https://github.com/stablecross/computer-assisted-theology/tree/main/debate-framework). Its [README](https://github.com/stablecross/computer-assisted-theology/blob/main/debate-framework/README.md) explains how a debate is judged.
 
 ## Contributions
 
@@ -200,9 +210,9 @@ Contributions do not buy a review, a standing, or a change to any paper. They ar
 
 The papers were drafted and revised with Claude (Anthropic), mostly Claude Opus up to version 5.5, with some runs on Claude Fable. Claude did most of the drafting, the revision after each review, and the checking of quotations against the NRSV.
 
-The papers were reviewed by GPT (OpenAI), up to GPT-6.1 Sol at maximum effort, and by Grok (xAI), up to Grok 4.6. Claude did a few review runs early on. The remaining reviews came from models other than the one that drafted the text.
+The papers have been reviewed by various models, including models from Anthropic, OpenAI, and xAI.
 
-The author is responsible for every claim in the papers.
+Each paper's authors are responsible for every claim in it.
 
 ## Cite
 
