@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 21
+Version 22
 
 ## Introduction
 
@@ -60,7 +60,7 @@ The territory and the time follow from the entitlement.
 
 With the equation, none of the variables matter. The promises were made to Christ alone (Gal 3:16). The heirs are those who belong to him, "heirs according to the promise" (3:29), and among them there is neither Jew nor Greek (3:28). So no value of Δ held under the promise satisfies the equation. A value claimed outside the promise has no warrant in the promise, and it needs a text of its own. Prove that there is no Δ that can satisfy the equation, and Dispensationalism falls.
 
-Under the law, descent did real work. The land was allotted by tribe and clan (Num 26:52–56), and the priesthood passed through Aaron's line. Paul says the law was added "until the offspring would come to whom the promise had been made" (Gal 3:19), and the Messiah had to come from David "according to the flesh" (Rom 1:3; 9:5). Abraham's heirs, though, were never counted by descent: "it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants" (Rom 9:8). The heirs are those who belong to Christ (Gal 3:29), and Paul counts his own descent from Israel as loss (Phil 3:5–8).
+Under the law, descent did real work. The land was allotted by tribe and clan (Num 26:52–56), and the priesthood passed through Aaron's line. Paul says the law was added "until the offspring would come to whom the promise had been made" (Gal 3:19), and the Messiah had to come from David "according to the flesh" (Rom 1:3; 9:5). Abraham's heirs, though, were never counted by descent: "it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants" (Rom 9:8). The heirs are those who belong to Christ (Gal 3:29), and Paul counts his own descent from Israel as loss (Phil 3:5–8). The law that gave descent its work also divided Jew from Gentile, and Christ abolished it: "He has abolished the law with its commandments and ordinances, that he might create in himself one new humanity in place of the two" (Eph 2:15). So any value of Δ greater than zero requires the law that Christ abolished.
 
 Dispensationalism puts flesh in two places where flesh does not belong. It puts flesh in its doctrine: descent from Jacob keeps a covenantal value among Christ's heirs. It puts flesh in its method: a reconstruction of the original meaning, made by natural human judgment, is given authority to exclude what a later inspired author says. Later Scripture never contradicts what God meant. It can correct what an interpreter thinks God meant. Their rule treats the interpreter's reading as God's meaning, so later Scripture is not allowed to correct it.
 
