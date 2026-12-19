@@ -1,6 +1,6 @@
 # Dispensationalism Debate
 
-Version 24
+Version 25
 
 ## Introduction
 
@@ -79,7 +79,7 @@ There are, by some counts, eight different definitions of Israel:
 
 The grammar of "the Israel of God" in Gal 6:16 is disputed, and how readers resolve it tends to follow their theology. Ephesians 2 does not depend on that grammar. Gentiles who were "aliens from the commonwealth of Israel" (2:12) are now "citizens with the saints" (2:19).
 
-To Israel, the Dispensationalist attaches the adjective “national”, as the recipient of covenant promises. The adjective does not say which of these senses is meant. Attached to sense 1, it is nonsense: there is no national Jacob the man. Attached to sense 7, it names Christ, the servant called Israel, to whom the promises were made (Gal 3:16). So the Dispensationalist must specify which definition of Israel is used in each of their doctrinal positions.
+To Israel, the Dispensationalist attaches the adjective “national”, as the recipient of covenant promises. The adjective does not say which of these senses is meant. Attached to sense 1, it names the nation counted from Jacob, whose children are "the children of the flesh" (Rom 9:8). Attached to sense 7, it names Christ, the servant called Israel, to whom the promises were made (Gal 3:16), whose children are children by adoption (Gal 4:5), "born, not of blood or of the will of the flesh or of the will of man, but of God" (John 1:13). Those who left Egypt under Moses "were unable to enter because of unbelief" (Heb 3:16, 19). "We who have believed enter that rest" (Heb 4:3). So the Dispensationalist must specify which definition of Israel is used in each of their doctrinal positions.
 
 ### The Land
 
